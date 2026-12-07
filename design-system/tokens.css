@@ -1,0 +1,78 @@
+/* ============================================================
+   Design System · Tokens
+   Fonte única de cor, tipografia, espaço, raio e movimento.
+   Troque os valores aqui e todo componente acompanha.
+   Prefixo --ds- para não colidir com outros projetos.
+============================================================ */
+
+:root {
+  /* Cor · superfícies e texto (tema claro) */
+  --ds-bg:      #fafaf9;
+  --ds-bg-2:    #f0f0ee;   /* fundo de imagens e blocos */
+  --ds-ink:     #111110;   /* texto principal */
+  --ds-ink-2:   #55554f;   /* texto secundário */
+  --ds-ink-3:   #8c8c85;   /* rótulos e metadados */
+  --ds-line:    #e4e4e0;   /* divisórias */
+
+  /* Cor · destaque. Único. Provisório: troque pela cor da sua marca. */
+  --ds-accent:  #3fb950;
+
+  /* Tipografia */
+  --ds-font: "Geist", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --ds-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ds-text-xs:   12px;
+  --ds-text-sm:   14px;
+  --ds-text-md:   16px;
+  --ds-text-lg:   18px;
+  --ds-text-xl:   clamp(24px, 2.6vw, 36px);
+  --ds-text-2xl:  clamp(44px, 6.4vw, 96px);   /* título de abertura */
+
+  /* Espaço · grade de 4px */
+  --ds-s1:  4px;
+  --ds-s2:  8px;
+  --ds-s3:  12px;
+  --ds-s4:  16px;
+  --ds-s6:  24px;
+  --ds-s8:  32px;
+  --ds-s10: 40px;
+  --ds-s12: 48px;
+  --ds-s16: 64px;
+  --ds-gutter: 24px;
+  --ds-max: 1280px;
+
+  /* Raio */
+  --ds-r-sm: 8px;
+  --ds-r-md: 12px;
+  --ds-r-lg: 16px;
+  --ds-r-pill: 999px;
+
+  /* Sombra e sobreposição (rótulos sobre imagem, alça do antes/depois) */
+  --ds-shadow-pop: 0 4px 16px rgba(0, 0, 0, 0.16);
+  --ds-overlay:    rgba(17, 17, 16, 0.64);
+  --ds-on-overlay: #ffffff;
+
+  /* Camadas */
+  --ds-z-menu: 39;
+  --ds-z-nav:  40;
+  --ds-z-skip: 50;
+
+  /* Breakpoints (CSS não aceita var() em @media; use estes valores):
+     celular < 768px · tablet >= 768px · desktop >= 900px · índice lateral >= 1100px */
+
+  /* Movimento: anime só transform e opacity */
+  --ds-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ds-fast: 160ms;
+  --ds-base: 240ms;
+  --ds-slow: 600ms;
+}
+@media (min-width: 768px) { :root { --ds-gutter: 40px; } }
+
+[data-theme="dark"] {
+  --ds-bg:    #0f0f0e;
+  --ds-bg-2:  #1a1a18;
+  --ds-ink:   #ededea;
+  --ds-ink-2: #a3a39c;
+  --ds-ink-3: #6f6f69;
+  --ds-line:  #262624;
+}

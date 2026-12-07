@@ -1,0 +1,107 @@
+/* Ajustes do site. Não edite ds/. Aqui só entram a identidade própria e correções de página. */
+
+:root { --ds-ink-3: #6b6b65; }                 /* ink-3 do sistema dá 3,2:1; este dá 4,7:1 sobre bg-2 */
+[data-theme="dark"] { --ds-ink-3: #85857e; }   /* sistema: 3,8:1; este: 4,7:1 sobre bg-2 */
+
+/* Abertura */
+.site-actions { display: flex; flex-wrap: wrap; gap: var(--ds-s3); margin-top: var(--ds-s8); }
+.ds-hero { padding-top: var(--ds-s8); }
+
+/* Cartões */
+.site-gap { margin-top: var(--ds-s12); }
+.site-top { object-position: center top; }   /* capturas de celular: mostra o topo da tela */
+.ds-card--text .ds-card__info { margin-top: 0; padding: var(--ds-s6); border: 1px solid var(--ds-line); border-radius: var(--ds-r-md); height: 100%; align-content: start; }
+a.ds-card--text:hover .ds-card__info { background: var(--ds-bg-2); }
+.ds-cards--3 > .ds-card { display: flex; flex-direction: column; }
+.ds-cards--3 > .ds-card .ds-card__info { flex: 1; align-content: start; }
+.site-live { align-items: baseline; flex-wrap: wrap; margin-top: var(--ds-s8); }
+.site-rows { margin-top: var(--ds-s12); }
+.site-skills { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Contato e textos longos no celular */
+.ds-contact__mail { overflow-wrap: anywhere; }
+.ds-row__title, .ds-card__desc, .ds-pillars p { overflow-wrap: break-word; }
+.ds-card__tags { white-space: normal; text-align: right; }
+
+/* Marcador de retrato: o texto precisa de 4,5:1 também sobre as listras escuras */
+.ds-placeholder { color: var(--ds-ink-2); }
+.ds-card__media.site-hero { aspect-ratio: 1568 / 740; }   /* capturas da hero dos sites, sem corte */
+.ds-card__info { grid-template-columns: 1fr; }
+.ds-card__tags { order: -1; grid-column: 1 / -1; align-self: start; white-space: normal; text-align: left; }   /* ramo · tipo em cima do nome */
+.ds-card__name { grid-column: 1 / -1; }
+
+/* ---------- Animações ---------- */
+@keyframes site-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes site-intro-in { to { transform: translateY(0); } }
+@keyframes site-intro-letter-out { to { transform: translateY(-110%); } }
+@keyframes site-intro-out { to { transform: translateY(-100%); visibility: hidden; } }
+
+/* Abertura: uma vez por visita (o script do head liga a classe) */
+.site-intro { display: none; }
+html.has-intro .site-intro {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; pointer-events: none;
+  background: #0a0a0a; color: #fafaf9;
+  animation: site-intro-out 0.6s cubic-bezier(0.7, 0, 0.3, 1) 1.6s forwards;
+}
+.site-intro__name { display: flex; overflow: hidden; padding: 0.1em 0; font-size: 20px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; }
+.site-intro__l { display: inline-block; transform: translateY(110%);
+  animation: site-intro-in 0.55s var(--ds-ease) calc(var(--i) * 30ms) forwards,
+             site-intro-letter-out 0.4s cubic-bezier(0.55, 0, 0.75, 0) calc(1.25s + var(--i) * 15ms) forwards; }
+.site-intro__sp { width: 0.25em; }
+
+/* Topo da home: o conteúdo sobe em sequência ao carregar (depois da abertura, se houver) */
+.ds-js .ds-hero > div > * { animation: site-rise 0.7s var(--ds-ease) both; animation-delay: calc(var(--n, 0) * 90ms); }
+.ds-js .ds-hero > div > :nth-child(1) { --n: 0; } .ds-js .ds-hero > div > :nth-child(2) { --n: 1; }
+.ds-js .ds-hero > div > :nth-child(3) { --n: 2; } .ds-js .ds-hero > div > :nth-child(4) { --n: 3; }
+.ds-js .ds-hero > div > :nth-child(5) { --n: 4; } .ds-js .ds-hero > div > :nth-child(6) { --n: 5; }
+html.has-intro .ds-hero > div > * { animation-delay: calc(1.7s + var(--n, 0) * 90ms); }
+.ds-js .ds-hero__photo { animation: site-rise 0.9s var(--ds-ease) 0.2s both; }
+html.has-intro .ds-hero__photo { animation-delay: 1.9s; }
+
+/* Filhos entram em sequência quando a seção aparece */
+.ds-js [data-in] :is(.ds-card, .ds-stat, .ds-flow > li, .ds-fig, .ds-decision, .ds-row) {
+  opacity: 0; transform: translateY(14px);
+  transition: opacity 600ms var(--ds-ease), transform 600ms var(--ds-ease);
+}
+.ds-js [data-in].is-in :is(.ds-card, .ds-stat, .ds-flow > li, .ds-fig, .ds-decision, .ds-row) {
+  opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+/* Capas em movimento: o vídeo fica por cima da imagem e aparece quando começa a tocar */
+.ds-card__media { position: relative; }
+.site-motion { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; transition: opacity 400ms var(--ds-ease), transform 600ms var(--ds-ease); }
+.site-motion.is-on { opacity: 1; }
+@media (hover: hover) { .ds-card:hover .ds-card__media .site-motion { transform: scale(1.03); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .site-intro, .site-motion { display: none !important; }
+  .ds-js .ds-hero > div > *, .ds-js .ds-hero__photo { animation: none; }
+  .ds-js [data-in] :is(.ds-card, .ds-stat, .ds-flow > li, .ds-fig, .ds-decision, .ds-row) { opacity: 1; transform: none; transition: none; }
+}
+
+/* Títulos de seção maiores, como no site de referência atualizado */
+.ds-section__title { font-size: clamp(22px, 2.4vw, 32px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
+.ds-section__meta { font-size: 12px; }
+@media (max-width: 767px) { .ds-section__head { margin-bottom: var(--ds-s6); } }
+
+/* Topo: tudo alinhado ao centro, e o tema vira botão de ícone (lua no claro, sol no escuro) */
+.ds-nav__links { align-items: center; }
+.ds-theme { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; color: var(--ds-ink-2);
+  transition: color var(--ds-fast) var(--ds-ease), background-color var(--ds-fast) var(--ds-ease); }
+.ds-theme:hover { color: var(--ds-ink); background: var(--ds-bg-2); }
+.ds-theme svg { width: 18px; height: 18px; }
+.ds-theme__sol { display: none; }
+[data-theme="dark"] .ds-theme__lua { display: none; }
+[data-theme="dark"] .ds-theme__sol { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .ds-theme__lua { display: none; }
+  :root:not([data-theme]) .ds-theme__sol { display: block; }
+}
+.ds-nav__links .ds-lang { margin-right: 0; }
+.ds-nav__links { gap: 20px; }
+
+/* Fluxo de seis etapas: três colunas por duas linhas */
+@media (min-width: 768px) { .ds-flow.site-flow6 { grid-template-columns: repeat(3, 1fr); } }
+
+/* Borda suave por cima da miniatura (a imagem cobre o fundo, então a linha vai num ::after) */
+.ds-card__media::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ds-ink) 16%, transparent); pointer-events: none; }

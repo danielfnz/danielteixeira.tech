@@ -1,0 +1,155 @@
+/* ============================================================
+   Design System · Páginas de projeto (case)
+   Carregue depois de tokens.css e components.css.
+   Só o que é genérico: abertura, resultados, índice, capítulo,
+   texto, figura, antes/depois, fluxo, decisão, citação.
+   Blocos feitos sob medida para um projeto ficam no próprio projeto.
+============================================================ */
+
+/* ---------- Abertura ---------- */
+.ds-ch { padding-block: clamp(48px, 9vh, 96px) clamp(48px, 7vh, 80px); }
+.ds-ch__back {
+  display: inline-flex; align-items: center; gap: var(--ds-s2); margin-bottom: var(--ds-s10);
+  font-size: var(--ds-text-sm); color: var(--ds-ink-2); transition: color var(--ds-fast) var(--ds-ease);
+}
+.ds-ch__back:hover { color: var(--ds-ink); }
+.ds-ch__back span { transition: transform 200ms var(--ds-ease); }
+.ds-ch__back:hover span { transform: translateX(-4px); }
+.ds-ch__tags { font: var(--ds-text-xs) var(--ds-mono); color: var(--ds-ink-3); margin-bottom: var(--ds-s4); }
+.ds-ch__title { font-size: clamp(56px, 10vw, 144px); font-weight: 500; line-height: 0.92; letter-spacing: -0.05em; }
+.ds-ch__grid { display: grid; gap: var(--ds-s8); margin-top: clamp(32px, 5vh, 48px); }
+.ds-ch__lead { max-width: 34ch; font-size: clamp(20px, 2vw, 28px); line-height: 1.35; letter-spacing: -0.015em; text-wrap: pretty; color: var(--ds-ink-2); }
+.ds-ch__lead em { font-style: normal; color: var(--ds-ink); }
+.ds-ch__meta { display: grid; grid-template-columns: 1fr 1fr; gap: 20px var(--ds-s8); font-size: var(--ds-text-sm); align-content: start; }
+.ds-ch__meta dt { color: var(--ds-ink-3); margin-bottom: var(--ds-s1); }
+@media (min-width: 900px) {
+  .ds-ch__grid { gap: var(--ds-s10); }
+  .ds-ch__lead { max-width: none; }
+  .ds-ch__meta { display: flex; flex-wrap: wrap; gap: 20px var(--ds-s16); }
+  .ds-ch__meta > div { max-width: 48ch; }
+}
+.ds-cover { overflow: hidden; border-radius: var(--ds-r-lg); background: var(--ds-bg-2); aspect-ratio: 16 / 10; }
+.ds-cover img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- Resultados ---------- */
+.ds-stats { display: grid; grid-template-columns: repeat(2, 1fr); }
+.ds-stat { display: flex; flex-direction: column; gap: var(--ds-s3); padding: var(--ds-s6) var(--ds-s6) var(--ds-s6) 0; border-bottom: 1px solid var(--ds-line); }
+.ds-stat__val { font-size: clamp(40px, 5vw, 64px); font-weight: 500; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.ds-stat__val small { font-size: 0.45em; letter-spacing: 0; color: var(--ds-ink-3); margin-left: 2px; }
+.ds-stat__key { max-width: 28ch; font-size: var(--ds-text-sm); color: var(--ds-ink-2); }
+@media (min-width: 900px) {
+  .ds-stats { grid-template-columns: repeat(4, 1fr); }
+  .ds-stats--3 { grid-template-columns: repeat(3, 1fr); }
+  .ds-stat { border-bottom: 0; padding-bottom: 0; }
+  .ds-stat + .ds-stat { padding-left: var(--ds-s6); border-left: 1px solid var(--ds-line); }
+}
+
+/* ---------- Corpo: índice fixo + leitura ---------- */
+.ds-body-grid { display: grid; }
+.ds-body-grid__main { min-width: 0; }
+.ds-toc { display: none; }
+@media (min-width: 1100px) {
+  .ds-body-grid { grid-template-columns: 220px 1fr; gap: var(--ds-s16); }
+  .ds-toc { display: block; position: sticky; top: 96px; align-self: start; font-size: var(--ds-text-sm); }
+  .ds-toc__title { font-weight: 500; margin-bottom: var(--ds-s4); }
+  .ds-toc ol { display: grid; gap: var(--ds-s1); border-left: 1px solid var(--ds-line); }
+  .ds-toc a {
+    display: flex; gap: var(--ds-s3); margin-left: -1px; padding: var(--ds-s1) 0 var(--ds-s1) var(--ds-s4);
+    border-left: 1px solid transparent; color: var(--ds-ink-3);
+    transition: color var(--ds-fast) var(--ds-ease), border-color var(--ds-fast) var(--ds-ease);
+  }
+  .ds-toc a:hover { color: var(--ds-ink); }
+  .ds-toc a[aria-current="true"] { color: var(--ds-ink); border-left-color: var(--ds-ink); }
+  .ds-toc__no { font: var(--ds-text-xs)/21px var(--ds-mono); }
+}
+
+/* ---------- Capítulo e texto ---------- */
+.ds-chapter { padding-bottom: clamp(64px, 10vh, 112px); scroll-margin-top: 80px; }
+.ds-chapter__head { display: flex; align-items: baseline; gap: var(--ds-s3); padding-top: var(--ds-s4); margin-bottom: var(--ds-s8); border-top: 1px solid var(--ds-line); }
+.ds-chapter__no { font: var(--ds-text-xs) var(--ds-mono); color: var(--ds-ink-3); }
+.ds-chapter__label { font-size: var(--ds-text-sm); font-weight: 500; }
+.ds-chapter__pill { margin-left: auto; font: var(--ds-text-xs) var(--ds-mono); color: var(--ds-ink-3); }
+.ds-chapter__title { max-width: 24ch; font-size: var(--ds-text-xl); font-weight: 500; line-height: 1.2; letter-spacing: -0.025em; text-wrap: balance; }
+.ds-prose { margin-top: 20px; color: var(--ds-ink-2); }
+.ds-prose p + p { margin-top: var(--ds-s4); }
+.ds-prose b { color: var(--ds-ink); font-weight: 500; }
+.ds-prose em { font-style: normal; color: var(--ds-ink); }
+.ds-prose ul, .ds-prose ol { display: grid; gap: var(--ds-s3); margin: var(--ds-s4) 0; padding-left: 20px; }
+.ds-prose ul { list-style: disc; }
+.ds-prose ol { list-style: decimal; }
+.ds-prose li::marker { color: var(--ds-ink-3); }
+
+/* ---------- Figuras ---------- */
+.ds-fig { margin-top: var(--ds-s10); }
+.ds-fig__media { overflow: hidden; border-radius: var(--ds-r-md); background: var(--ds-bg-2); }
+.ds-fig__media img, .ds-fig__media video { width: 100%; height: auto; display: block; }
+.ds-fig__cap { margin-top: var(--ds-s3); font-size: var(--ds-text-sm); color: var(--ds-ink-3); }
+.ds-fig__cap b { color: var(--ds-ink-2); font-weight: 500; }
+.ds-figs { display: grid; gap: var(--ds-s4); margin-top: var(--ds-s10); }
+.ds-figs .ds-fig { margin-top: 0; }
+@media (min-width: 768px) {
+  .ds-figs--2 { grid-template-columns: 1fr 1fr; }
+  .ds-figs--3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Antes e depois (arraste; comportamento em ds.js) */
+.ds-ba { position: relative; overflow: hidden; border-radius: var(--ds-r-md); background: var(--ds-bg-2); cursor: ew-resize; user-select: none; touch-action: pan-y; }
+.ds-ba__img { display: block; width: 100%; height: auto; pointer-events: none; }
+.ds-ba__img--before { position: absolute; inset: 0; height: 100%; object-fit: cover; clip-path: inset(0 50% 0 0); }
+.ds-ba__handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08); }
+.ds-ba__handle::after {
+  content: "‹ ›"; position: absolute; top: 50%; left: 50%;
+  display: grid; place-items: center; width: 40px; height: 40px; margin: -20px 0 0 -20px;
+  border-radius: 50%; background: #fff; color: #111110; font-size: 16px; letter-spacing: 2px; box-shadow: var(--ds-shadow-pop);
+}
+.ds-ba__label {
+  position: absolute; top: var(--ds-s4); padding: var(--ds-s1) 10px; border-radius: var(--ds-r-pill);
+  background: var(--ds-overlay); color: var(--ds-on-overlay); font: var(--ds-text-xs) var(--ds-mono);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.ds-ba__label--before { left: var(--ds-s4); }
+.ds-ba__label--after { right: var(--ds-s4); }
+
+/* ---------- Fluxo em etapas ---------- */
+.ds-flow { display: grid; margin-top: var(--ds-s10); }
+.ds-flow li { display: grid; grid-template-columns: 40px 1fr; gap: 0 var(--ds-s3); padding: var(--ds-s4) 0; border-top: 1px solid var(--ds-line); }
+.ds-flow__no { grid-row: span 2; font: var(--ds-text-xs)/24px var(--ds-mono); color: var(--ds-ink-3); }
+.ds-flow__label { font-weight: 500; }
+.ds-flow__desc { font-size: var(--ds-text-sm); color: var(--ds-ink-2); }
+.ds-flow li:last-child .ds-flow__label::after { content: ""; display: inline-block; width: 8px; height: 8px; margin-left: var(--ds-s2); border-radius: 50%; background: var(--ds-ink); vertical-align: middle; }
+@media (min-width: 900px) {
+  .ds-flow { grid-template-columns: repeat(5, 1fr); }
+  .ds-flow li { grid-template-columns: 1fr; padding: var(--ds-s4) var(--ds-s4) 0 0; gap: var(--ds-s1); }
+  .ds-flow__no { grid-row: auto; margin-bottom: var(--ds-s2); }
+}
+
+/* ---------- Decisão-chave ---------- */
+.ds-decision { margin-top: var(--ds-s10); padding: clamp(24px, 4vw, 40px); border-radius: var(--ds-r-md); background: var(--ds-bg-2); }
+.ds-decision__label { font: var(--ds-text-xs) var(--ds-mono); color: var(--ds-ink-3); }
+.ds-decision h3 { max-width: 28ch; margin-top: var(--ds-s3); font-size: clamp(20px, 2vw, 26px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; text-wrap: balance; }
+.ds-decision .ds-prose { margin-top: var(--ds-s4); }
+.ds-decision__trade { margin-top: 20px; padding-top: var(--ds-s4); border-top: 1px solid var(--ds-line); font-size: var(--ds-text-sm); }
+
+/* ---------- Linha com rolagem lateral ---------- */
+.ds-scrollrow { display: flex; gap: var(--ds-s4); margin-top: var(--ds-s10); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: var(--ds-s1); }
+.ds-scrollrow::-webkit-scrollbar { display: none; }
+.ds-scrollrow > * { flex: 0 0 auto; scroll-snap-align: start; }
+.ds-scrollrow img { width: clamp(200px, 22vw, 260px); height: auto; border-radius: var(--ds-r-md); background: var(--ds-bg-2); }
+
+/* ---------- Citação de fecho ---------- */
+.ds-quote { padding-top: var(--ds-s8); border-top: 1px solid var(--ds-line); }
+.ds-quote p { max-width: 24ch; font-size: clamp(28px, 3.6vw, 48px); font-weight: 500; line-height: 1.12; letter-spacing: -0.035em; text-wrap: balance; }
+.ds-quote__by { display: inline-flex; align-items: center; gap: var(--ds-s3); margin-top: var(--ds-s6); }
+.ds-quote__ava { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; background: var(--ds-bg-2); }
+.ds-quote__ava img { width: 100%; height: 100%; object-fit: cover; }
+.ds-quote cite { font-style: normal; font-size: var(--ds-text-sm); color: var(--ds-ink-3); line-height: 1.4; }
+.ds-quote cite b { color: var(--ds-ink); font-weight: 500; }
+
+/* ---------- Próximo projeto: reutiliza .ds-card ---------- */
+.ds-next .ds-card__media { aspect-ratio: 21 / 9; }
+@media (max-width: 767px) { .ds-next .ds-card__media { aspect-ratio: 16 / 10; } }
+
+/* ---------- Entrada suave ao rolar (precisa de ds.js; sem JS, tudo aparece) ---------- */
+.ds-js [data-in] { opacity: 0; transform: translateY(16px); transition: opacity var(--ds-slow) var(--ds-ease), transform var(--ds-slow) var(--ds-ease); }
+.ds-js [data-in].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .ds-js [data-in] { opacity: 1; transform: none; transition: none; } }

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design System · Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="case.css">
+  <style>
+    /* estilos só do catálogo (não fazem parte do sistema) */
+    .cat-grid { display: grid; gap: var(--ds-s4); grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+    .cat-sw { border-radius: var(--ds-r-md); border: 1px solid var(--ds-line); overflow: hidden; }
+    .cat-sw i { display: block; height: 72px; border-bottom: 1px solid var(--ds-line); }
+    .cat-sw span { display: block; padding: var(--ds-s3); font: var(--ds-text-xs) var(--ds-mono); color: var(--ds-ink-2); }
+    .cat-stack { display: grid; gap: var(--ds-s10); grid-template-columns: minmax(0, 1fr); }
+    .cat-inline { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ds-s4); }
+    .cat-space { display: flex; align-items: center; gap: var(--ds-s4); font: var(--ds-text-xs) var(--ds-mono); color: var(--ds-ink-3); }
+    .cat-space i { display: block; height: 12px; background: var(--ds-ink); border-radius: 2px; }
+    .cat-lab { margin-bottom: var(--ds-s4); }
+    .cat-demo { padding: var(--ds-s6); border-radius: var(--ds-r-md); box-shadow: inset 0 0 0 1px var(--ds-line); }
+    .cat-demo--flush { padding: 0; box-shadow: none; }
+  </style>
+</head>
+<body>
+  <a class="ds-skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="ds-nav">
+    <div class="ds-wrap ds-nav__in">
+      <span class="ds-brand">Design System</span>
+      <nav class="ds-nav__links" aria-label="Seções">
+        <a href="#cores">Cores</a>
+        <a href="#tipografia">Tipografia</a>
+        <a href="#espaco">Espaço</a>
+        <a href="#base">Base</a>
+        <a href="#home">Home</a>
+        <a href="#case">Case</a>
+        <button type="button" class="ds-lang" data-ds-theme aria-label="Alternar tema claro e escuro">Tema</button>
+      </nav>
+      <button type="button" class="ds-menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="ds-menu" id="menu" aria-label="Menu">
+    <a href="#cores">Cores</a>
+    <a href="#tipografia">Tipografia</a>
+    <a href="#espaco">Espaço</a>
+    <a href="#base">Base</a>
+    <a href="#home">Home</a>
+    <a href="#case">Case</a>
+  </nav>
+
+  <main class="ds-wrap" id="conteudo" style="padding-top: var(--ds-s8)">
+
+    <section class="ds-section" id="cores">
+      <div class="ds-section__head"><h2 class="ds-section__title">Cores</h2><span class="ds-section__meta">tokens.css</span></div>
+      <div class="cat-grid">
+        <div class="cat-sw"><i style="background:var(--ds-bg)"></i><span>--ds-bg</span></div>
+        <div class="cat-sw"><i style="background:var(--ds-bg-2)"></i><span>--ds-bg-2</span></div>
+        <div class="cat-sw"><i style="background:var(--ds-ink)"></i><span>--ds-ink</span></div>
+        <div class="cat-sw"><i style="background:var(--ds-ink-2)"></i><span>--ds-ink-2</span></div>
+        <div class="cat-sw"><i style="background:var(--ds-ink-3)"></i><span>--ds-ink-3</span></div>
+        <div class="cat-sw"><i style="background:var(--ds-line)"></i><span>--ds-line</span></div>
+        <div class="cat-sw"><i style="background:var(--ds-accent)"></i><span>--ds-accent</span></div>
+      </div>
+    </section>
+
+    <section class="ds-section" id="tipografia">
+      <div class="ds-section__head"><h2 class="ds-section__title">Tipografia</h2><span class="ds-section__meta">Geist · Geist Mono</span></div>
+      <div class="cat-stack" style="gap: var(--ds-s6)">
+        <div><p class="ds-label">.ds-display</p><p class="ds-display">Título de abertura</p></div>
+        <div><p class="ds-label">.ds-headline</p><p class="ds-headline">Frase de destaque para abrir uma seção</p></div>
+        <div><p class="ds-label">.ds-lead</p><p class="ds-lead">Texto de apoio logo abaixo do título, com cor secundária e linha confortável.</p></div>
+        <div><p class="ds-label">.ds-body</p><p class="ds-body">Texto corrido para parágrafos mais longos, com largura limitada para leitura.</p></div>
+        <div><p class="ds-label">.ds-label</p><p class="ds-label">Rótulo e metadado em fonte mono</p></div>
+      </div>
+    </section>
+
+    <section class="ds-section" id="espaco">
+      <div class="ds-section__head"><h2 class="ds-section__title">Espaço e raio</h2><span class="ds-section__meta">grade de 4px</span></div>
+      <div class="cat-stack" style="gap: var(--ds-s4)">
+        <div class="cat-space"><i style="width:var(--ds-s1)"></i>--ds-s1 · 4</div>
+        <div class="cat-space"><i style="width:var(--ds-s2)"></i>--ds-s2 · 8</div>
+        <div class="cat-space"><i style="width:var(--ds-s3)"></i>--ds-s3 · 12</div>
+        <div class="cat-space"><i style="width:var(--ds-s4)"></i>--ds-s4 · 16</div>
+        <div class="cat-space"><i style="width:var(--ds-s6)"></i>--ds-s6 · 24</div>
+        <div class="cat-space"><i style="width:var(--ds-s8)"></i>--ds-s8 · 32</div>
+        <div class="cat-space"><i style="width:var(--ds-s10)"></i>--ds-s10 · 40</div>
+        <div class="cat-space"><i style="width:var(--ds-s12)"></i>--ds-s12 · 48</div>
+        <div class="cat-space"><i style="width:var(--ds-s16)"></i>--ds-s16 · 64</div>
+      </div>
+      <div class="cat-inline" style="margin-top: var(--ds-s8)">
+        <div class="cat-demo" style="border-radius:var(--ds-r-sm)">--ds-r-sm · 8</div>
+        <div class="cat-demo" style="border-radius:var(--ds-r-md)">--ds-r-md · 12</div>
+        <div class="cat-demo" style="border-radius:var(--ds-r-lg)">--ds-r-lg · 16</div>
+        <div class="cat-demo" style="border-radius:var(--ds-r-pill)">--ds-r-pill</div>
+      </div>
+    </section>
+
+    <section class="ds-section" id="base">
+      <div class="ds-section__head"><h2 class="ds-section__title">Componentes base</h2><span class="ds-section__meta">components.css</span></div>
+      <div class="cat-stack">
+        <div>
+          <p class="ds-label cat-lab">Botão e link</p>
+          <div class="cat-inline">
+            <a class="ds-btn" href="#base">Primário</a>
+            <a class="ds-btn ds-btn--ghost" href="#base">Secundário</a>
+            <a class="ds-link" href="#base">Link sublinhado</a>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Tag e status</p>
+          <div class="cat-inline">
+            <span class="ds-tag">UI</span><span class="ds-tag">Sistema</span>
+            <span class="ds-status"><span class="ds-status__dot"></span>Disponível</span>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Card de projeto</p>
+          <div class="ds-cards ds-cards--2">
+            <a class="ds-card" href="#base">
+              <div class="ds-card__media"><div class="ds-placeholder">imagem do projeto 16:10</div></div>
+              <div class="ds-card__info">
+                <span class="ds-card__name">Nome do projeto</span>
+                <span class="ds-card__tags">Tag · Tag</span>
+                <span class="ds-card__desc">Uma frase sobre o problema e o resultado.</span>
+              </div>
+            </a>
+            <a class="ds-card" href="#base">
+              <div class="ds-card__media"><div class="ds-placeholder">imagem do projeto 16:10</div></div>
+              <div class="ds-card__info">
+                <span class="ds-card__name">Outro projeto</span>
+                <span class="ds-card__tags">Tag · Tag</span>
+                <span class="ds-card__desc">Uma frase sobre o problema e o resultado.</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Linha de experiência</p>
+          <div class="ds-row" style="border-bottom:1px solid var(--ds-line)">
+            <span class="ds-row__title">Cargo · Empresa</span>
+            <span class="ds-row__meta">2022 – hoje</span>
+            <span class="ds-row__desc">Uma linha sobre o que você fez e o que mudou.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ds-section" id="home">
+      <div class="ds-section__head"><h2 class="ds-section__title">Blocos da página inicial</h2><span class="ds-section__meta">components.css</span></div>
+      <div class="cat-stack">
+        <div>
+          <p class="ds-label cat-lab">Hero (retrato some no celular)</p>
+          <div class="ds-hero" style="padding-block:0">
+            <div>
+              <p class="ds-status ds-hero__status"><span class="ds-status__dot"></span>Disponível para novos projetos</p>
+              <h3 class="ds-display">Sua profissão em duas linhas</h3>
+              <p class="ds-lead ds-hero__lead">Uma frase que diz o que você faz, para quem e com que resultado.</p>
+              <dl class="ds-meta"><div><dt>Base</dt><dd>Cidade · remoto</dd></div><div><dt>Agora</dt><dd>Empresa atual</dd></div></dl>
+            </div>
+            <div class="ds-hero__photo"><div class="ds-placeholder">retrato 2:3</div></div>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Faixa de logos</p>
+          <div class="ds-marquee"><div class="ds-marquee__track">
+            <div class="ds-marquee__list"><span class="ds-marquee__item">CLIENTE A</span><span class="ds-marquee__item">CLIENTE B</span><span class="ds-marquee__item">CLIENTE C</span><span class="ds-marquee__item">CLIENTE D</span><span class="ds-marquee__item">CLIENTE E</span></div>
+            <div class="ds-marquee__list" aria-hidden="true"><span class="ds-marquee__item">CLIENTE A</span><span class="ds-marquee__item">CLIENTE B</span><span class="ds-marquee__item">CLIENTE C</span><span class="ds-marquee__item">CLIENTE D</span><span class="ds-marquee__item">CLIENTE E</span></div>
+          </div></div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Sobre</p>
+          <div class="ds-about">
+            <div class="ds-about__photo"><div class="ds-placeholder">foto 4:5</div></div>
+            <div>
+              <p class="ds-headline">Uma frase de posicionamento, em até quatro linhas.</p>
+              <p class="ds-body ds-about__text">Um parágrafo com sua trajetória. Curto, concreto, sem adjetivos vazios.</p>
+              <div class="ds-pillars">
+                <div><h3>Pilar um</h3><p>Uma linha.</p></div>
+                <div><h3>Pilar dois</h3><p>Uma linha.</p></div>
+                <div><h3>Pilar três</h3><p>Uma linha.</p></div>
+              </div>
+              <div class="ds-links"><a class="ds-link" href="#home">LinkedIn</a><a class="ds-link" href="#home">Instagram</a></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Banner escuro (chamada para outra página)</p>
+          <div class="ds-callout">
+            <div>
+              <span class="ds-callout__eyebrow">Processo · versão 1.0</span>
+              <h3>Como eu trabalho, do início ao fim</h3>
+              <p>Um resumo de <b>duas linhas</b> do que a pessoa vai encontrar na outra página.</p>
+              <div class="ds-callout__foot"><a class="ds-btn" href="#home">Ver o processo</a><span class="ds-callout__note">Material grátis, sem cadastro</span></div>
+            </div>
+            <div class="ds-callout__panel">
+              <div class="ds-callout__step"><i>01</i><span>Primeira etapa</span></div>
+              <div class="ds-callout__step"><i>02</i><span>Segunda etapa</span></div>
+              <div class="ds-callout__step"><i>03</i><span>Terceira etapa</span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Contato</p>
+          <div class="ds-contact">
+            <p class="ds-contact__title">Vamos conversar</p>
+            <a class="ds-contact__mail" href="#home">oi@seudominio.com</a>
+            <div class="ds-contact__links"><a class="ds-btn" href="#home">Enviar e-mail</a><a class="ds-btn ds-btn--ghost" href="#home">LinkedIn</a><a class="ds-btn ds-btn--ghost" href="#home">WhatsApp</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ds-section" id="case">
+      <div class="ds-section__head"><h2 class="ds-section__title">Blocos de página de projeto</h2><span class="ds-section__meta">case.css</span></div>
+      <div class="cat-stack">
+        <div>
+          <p class="ds-label cat-lab">Abertura</p>
+          <div class="ds-ch" style="padding-block:0">
+            <a class="ds-ch__back" href="#case"><span>←</span> Trabalho</a>
+            <p class="ds-ch__tags">Tag · Tag · 2025</p>
+            <h3 class="ds-ch__title" style="font-size:clamp(48px,8vw,112px)">Projeto</h3>
+            <div class="ds-ch__grid">
+              <p class="ds-ch__lead">Uma frase sobre o seu papel e o <em>resultado principal</em>.</p>
+              <dl class="ds-ch__meta"><div><dt>Cliente</dt><dd>Nome</dd></div><div><dt>Papel</dt><dd>Seu papel</dd></div><div><dt>Frente</dt><dd>O que fez</dd></div><div><dt>Ano</dt><dd>2025</dd></div></dl>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Resultados</p>
+          <div class="ds-stats">
+            <div class="ds-stat"><span class="ds-stat__val">60<small>%</small></span><span class="ds-stat__key">Menos tempo até o primeiro valor.</span></div>
+            <div class="ds-stat"><span class="ds-stat__val">2<small>x</small></span><span class="ds-stat__key">Mais cadastros aprovados.</span></div>
+            <div class="ds-stat"><span class="ds-stat__val">−30<small>%</small></span><span class="ds-stat__key">Chamados de suporte.</span></div>
+            <div class="ds-stat"><span class="ds-stat__val">0</span><span class="ds-stat__key">Tickets de engenharia.</span></div>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Índice lateral + capítulo + texto (índice aparece a partir de 1100px)</p>
+          <div class="ds-body-grid">
+            <aside class="ds-toc"><p class="ds-toc__title">Neste case</p>
+              <ol><li><a href="#cap-1" aria-current="true"><span class="ds-toc__no">00</span>Contexto</a></li><li><a href="#cap-2"><span class="ds-toc__no">01</span>Processo</a></li></ol>
+            </aside>
+            <div class="ds-body-grid__main">
+              <article class="ds-chapter" id="cap-1" style="padding-bottom:0">
+                <div class="ds-chapter__head"><span class="ds-chapter__no">00</span><span class="ds-chapter__label">Contexto</span><span class="ds-chapter__pill">Empresa · 2025</span></div>
+                <h3 class="ds-chapter__title">Uma frase que resume o capítulo.</h3>
+                <div class="ds-prose">
+                  <p>Parágrafo de texto com <b>trecho em destaque</b> e o resto em cor secundária.</p>
+                  <ul><li>Item de lista um</li><li>Item de lista dois</li></ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Figura e figuras lado a lado</p>
+          <div class="ds-figs ds-figs--2" style="margin-top:0">
+            <figure class="ds-fig"><div class="ds-fig__media"><div class="ds-placeholder" style="aspect-ratio:4/3">figura 4:3</div></div><figcaption class="ds-fig__cap"><b>Legenda.</b> O que a imagem mostra.</figcaption></figure>
+            <figure class="ds-fig"><div class="ds-fig__media"><div class="ds-placeholder" style="aspect-ratio:4/3">figura 4:3</div></div><figcaption class="ds-fig__cap"><b>Legenda.</b> O que a imagem mostra.</figcaption></figure>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Antes e depois (arraste ou use as setas)</p>
+          <div class="ds-ba">
+            <img class="ds-ba__img" alt="Depois" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='600'%3E%3Crect width='1200' height='600' fill='%23d9e6dc'/%3E%3Ctext x='600' y='310' font-family='monospace' font-size='28' text-anchor='middle' fill='%23333'%3Edepois%3C/text%3E%3C/svg%3E">
+            <img class="ds-ba__img ds-ba__img--before" alt="Antes" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='600'%3E%3Crect width='1200' height='600' fill='%23e6dcd9'/%3E%3Ctext x='600' y='310' font-family='monospace' font-size='28' text-anchor='middle' fill='%23333'%3Eantes%3C/text%3E%3C/svg%3E">
+            <span class="ds-ba__handle"></span>
+            <span class="ds-ba__label ds-ba__label--before">Antes</span>
+            <span class="ds-ba__label ds-ba__label--after">Depois</span>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Fluxo em etapas</p>
+          <ol class="ds-flow" style="margin-top:0">
+            <li><span class="ds-flow__no">01</span><span class="ds-flow__label">Descobrir</span><span class="ds-flow__desc">Uma linha.</span></li>
+            <li><span class="ds-flow__no">02</span><span class="ds-flow__label">Definir</span><span class="ds-flow__desc">Uma linha.</span></li>
+            <li><span class="ds-flow__no">03</span><span class="ds-flow__label">Desenhar</span><span class="ds-flow__desc">Uma linha.</span></li>
+            <li><span class="ds-flow__no">04</span><span class="ds-flow__label">Validar</span><span class="ds-flow__desc">Uma linha.</span></li>
+            <li><span class="ds-flow__no">05</span><span class="ds-flow__label">Entregar</span><span class="ds-flow__desc">Uma linha.</span></li>
+          </ol>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Decisão-chave</p>
+          <div class="ds-decision" style="margin-top:0">
+            <span class="ds-decision__label">Decisão-chave</span>
+            <h3>A escolha que mudou o rumo do projeto</h3>
+            <div class="ds-prose"><p>Por que você decidiu assim e o que foi considerado.</p></div>
+            <p class="ds-decision__trade"><b>Troca:</b> o que se perdeu ao decidir assim.</p>
+          </div>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Citação de fecho</p>
+          <blockquote class="ds-quote"><p>Uma frase de depoimento ou de fecho.</p>
+            <div class="ds-quote__by"><span class="ds-quote__ava"><div class="ds-placeholder"></div></span><cite><b>Nome</b><br>Cargo, Empresa</cite></div>
+          </blockquote>
+        </div>
+        <div>
+          <p class="ds-label cat-lab">Próximo projeto (usa o card)</p>
+          <div class="ds-next">
+            <a class="ds-card" href="#case">
+              <div class="ds-card__media"><div class="ds-placeholder">imagem 21:9</div></div>
+              <div class="ds-card__info"><span class="ds-card__name">Próximo projeto</span><span class="ds-card__tags">Tag · Tag</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="ds-wrap"><footer class="ds-footer"><span>Design System</span><span>v0.2</span></footer></div>
+  <script src="ds.js" defer></script>
+</body>
+</html>

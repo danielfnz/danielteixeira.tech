@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BuscaLead - AI agents for B2B prospecting | Daniel Teixeira</title>
+  <meta name="description" content="BuscaLead case study: a B2B SaaS for prospecting and autonomous sales with AI agents, a base of 29 million companies, Fastify, Angular and RabbitMQ.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Daniel Leonardo de Souza Teixeira">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)">
+  <link rel="alternate" hreflang="pt-BR" href="https://danielteixeira.tech/cases/buscalead.html">
+  <link rel="alternate" hreflang="en" href="https://danielteixeira.tech/en/cases/buscalead.html">
+  <link rel="alternate" hreflang="x-default" href="https://danielteixeira.tech/cases/buscalead.html">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <script>try{if(!sessionStorage.getItem("site-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("has-intro");sessionStorage.setItem("site-intro","1")}}catch(e){}</script>
+  <script>try{var t=localStorage.getItem('ds-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../../ds/tokens.css">
+  <link rel="stylesheet" href="../../ds/components.css">
+  <link rel="stylesheet" href="../../ds/case.css">
+  <link rel="stylesheet" href="../../site.css">
+  <!-- seo:start -->
+  <link rel="canonical" href="https://danielteixeira.tech/en/cases/buscalead.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Daniel Teixeira">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="BuscaLead - AI agents for B2B prospecting | Daniel Teixeira">
+  <meta property="og:description" content="BuscaLead case study: a B2B SaaS for prospecting and autonomous sales with AI agents, a base of 29 million companies, Fastify, Angular and RabbitMQ.">
+  <meta property="og:url" content="https://danielteixeira.tech/en/cases/buscalead.html">
+  <meta property="og:image" content="https://danielteixeira.tech/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daniel Teixeira, Senior Full-stack Engineer: Angular, TypeScript, Node.js and AI agents">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BuscaLead - AI agents for B2B prospecting | Daniel Teixeira">
+  <meta name="twitter:description" content="BuscaLead case study: a B2B SaaS for prospecting and autonomous sales with AI agents, a base of 29 million companies, Fastify, Angular and RabbitMQ.">
+  <meta name="twitter:image" content="https://danielteixeira.tech/assets/og-en.png">
+  <meta name="twitter:image:alt" content="Daniel Teixeira, Senior Full-stack Engineer: Angular, TypeScript, Node.js and AI agents">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://danielteixeira.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "BuscaLead", "item": "https://danielteixeira.tech/en/cases/buscalead.html"}]}</script>
+  <!-- seo:end -->
+</head>
+<body>
+  <div class="site-intro" aria-hidden="true"><span class="site-intro__name"><span class="site-intro__l" style="--i:0">D</span><span class="site-intro__l" style="--i:1">a</span><span class="site-intro__l" style="--i:2">n</span><span class="site-intro__l" style="--i:3">i</span><span class="site-intro__l" style="--i:4">e</span><span class="site-intro__l" style="--i:5">l</span><span class="site-intro__sp"></span><span class="site-intro__l" style="--i:7">T</span><span class="site-intro__l" style="--i:8">e</span><span class="site-intro__l" style="--i:9">i</span><span class="site-intro__l" style="--i:10">x</span><span class="site-intro__l" style="--i:11">e</span><span class="site-intro__l" style="--i:12">i</span><span class="site-intro__l" style="--i:13">r</span><span class="site-intro__l" style="--i:14">a</span></span></div>
+  <a class="ds-skip" href="#content">Skip to content</a>
+  <header class="ds-nav">
+    <div class="ds-wrap ds-nav__in">
+      <a class="ds-brand" href="../index.html">Daniel Teixeira</a>
+      <nav class="ds-nav__links" aria-label="Sections">
+        <a href="../index.html#cases">Cases</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="ds-lang" href="../../cases/buscalead.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT: ler esta página em português">PT</a>
+        <button type="button" class="ds-theme" data-ds-theme aria-label="Switch between light and dark theme"><svg class="ds-theme__lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="ds-theme__sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+      </nav>
+      <button type="button" class="ds-menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="ds-menu" id="menu" aria-label="Menu">
+    <a href="../index.html#cases">Cases</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+
+  <main class="ds-wrap" id="content">
+
+    <header class="ds-ch">
+      <a class="ds-ch__back" href="../index.html#cases"><span>←</span> Cases</a>
+      <p class="ds-ch__tags">B2B SaaS · AI · Own product · 2026</p>
+      <h1 class="ds-ch__title">BuscaLead</h1>
+      <div class="ds-ch__grid">
+        <p class="ds-ch__lead">A platform that takes a company from <em>finding leads</em> to a salesperson closing the deal, with AI agents in between.</p>
+        <dl class="ds-ch__meta">
+          <div><dt>Role</dt><dd>Founder and AI Engineer</dd></div>
+          <div><dt>Company</dt><dd>TM Soluções Digitais (own product)</dd></div>
+          <div><dt>Period</dt><dd>Sep 2026 – now</dd></div>
+          <div><dt>Stack</dt><dd>Angular 20 · Fastify 5 · TypeScript · Supabase · RabbitMQ</dd></div>
+          <div><dt>Live</dt><dd><a class="ds-link" href="https://buscalead.com" target="_blank" rel="noopener">buscalead.com</a></dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="ds-section" aria-label="Project numbers" data-in>
+      <div class="ds-stats">
+        <div class="ds-stat"><span class="ds-stat__val">~29<small> M</small></span><span class="ds-stat__key">active companies in its own database, built from Brazilian Federal Revenue public data.</span></div>
+        <div class="ds-stat"><span class="ds-stat__val">21</span><span class="ds-stat__key">search filters: industry code, state, size, share capital and more.</span></div>
+        <div class="ds-stat"><span class="ds-stat__val">3</span><span class="ds-stat__key">types of AI agent in production: SDR, support and orders.</span></div>
+        <div class="ds-stat"><span class="ds-stat__val">53</span><span class="ds-stat__key">E2E specs with Playwright, besides backend and front-end tests.</span></div>
+      </div>
+    </section>
+
+    <div class="ds-body-grid">
+      <aside class="ds-toc" aria-label="In this case study"><p class="ds-toc__title">In this case study</p>
+        <ol>
+          <li><a href="#cap-product" aria-current="true"><span class="ds-toc__no">00</span>The product</a></li>
+          <li><a href="#cap-agents"><span class="ds-toc__no">01</span>AI agents</a></li>
+          <li><a href="#cap-architecture"><span class="ds-toc__no">02</span>Architecture</a></li>
+          <li><a href="#cap-decisions"><span class="ds-toc__no">03</span>Decisions</a></li>
+          <li><a href="#cap-quality"><span class="ds-toc__no">04</span>Quality and operations</a></li>
+          <li><a href="#cap-screens"><span class="ds-toc__no">05</span>Screens</a></li>
+        </ol>
+      </aside>
+      <div class="ds-body-grid__main">
+
+        <article class="ds-chapter" id="cap-product" data-in>
+          <div class="ds-chapter__head"><span class="ds-chapter__no">00</span><span class="ds-chapter__label">The product</span><span class="ds-chapter__pill">TM Soluções Digitais · 2026</span></div>
+          <h2 class="ds-chapter__title">From public company data to a salesperson closing the deal.</h2>
+          <div class="ds-prose">
+            <p>BuscaLead covers the whole prospecting chain: <b>company database, search, leads, segmented lists, mass WhatsApp campaigns, qualification by an AI agent, kanban CRM, handoff to a salesperson, goals and sales forecast.</b></p>
+            <ul>
+              <li>Its own database with about 29 million active companies, taken from Federal Revenue data on a self-hosted server, and a search with 21 filters.</li>
+              <li>Campaigns built in an 8-step wizard, with A/B tests, follow-ups, business hours, a daily limit, a 30-day gap between contacts and phone number warm-up.</li>
+              <li>Growth through programmatic SEO and a free sign-up with 200 leads that never expire. Five plans, from free to Pro, billed through Asaas.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ds-chapter" id="cap-agents" data-in>
+          <div class="ds-chapter__head"><span class="ds-chapter__no">01</span><span class="ds-chapter__label">AI agents</span><span class="ds-chapter__pill">in production</span></div>
+          <h2 class="ds-chapter__title">Three agents, one central LLM client.</h2>
+          <div class="ds-prose">
+            <p>When a lead replies to a campaign, the agent takes over the conversation. <b>Each type of agent has one job.</b></p>
+            <ul>
+              <li><b>SDR:</b> qualifies the lead as hot, warm or cold.</li>
+              <li><b>Support:</b> answers with RAG on pgvector, in Supabase. I check answer quality and watch latency and cost of each LLM call.</li>
+              <li><b>Orders:</b> builds the order from the product catalog.</li>
+            </ul>
+            <p>All of them go through a central LLM client with retry, circuit breaker and cost telemetry. The flows use agent memory and the Model Context Protocol (MCP).</p>
+          </div>
+        </article>
+
+        <article class="ds-chapter" id="cap-architecture" data-in>
+          <div class="ds-chapter__head"><span class="ds-chapter__no">02</span><span class="ds-chapter__label">Architecture</span><span class="ds-chapter__pill">modular monolith</span></div>
+          <h2 class="ds-chapter__title">Three kinds of process, driven by events.</h2>
+          <ol class="ds-flow">
+            <li><span class="ds-flow__no">01</span><span class="ds-flow__label">API</span><span class="ds-flow__desc">Fastify 5 and TypeScript. REST, HMAC-signed webhooks, JWT and API keys.</span></li>
+            <li><span class="ds-flow__no">02</span><span class="ds-flow__label">Queue</span><span class="ds-flow__desc">RabbitMQ with 5 queues, retry, DLQ and publisher confirms.</span></li>
+            <li><span class="ds-flow__no">03</span><span class="ds-flow__label">Worker</span><span class="ds-flow__desc">5 consumers and 24 crons inside the same process.</span></li>
+            <li><span class="ds-flow__no">04</span><span class="ds-flow__label">Front-end</span><span class="ds-flow__desc">Angular 20 with standalone components, SSR with Express, PWA and Tailwind CSS 4.</span></li>
+            <li><span class="ds-flow__no">05</span><span class="ds-flow__label">Data and channels</span><span class="ds-flow__desc">Supabase and PostgreSQL, Redis. WhatsApp through Evolution and the Meta Cloud API.</span></li>
+          </ol>
+        </article>
+
+        <article class="ds-chapter" id="cap-decisions" data-in>
+          <div class="ds-chapter__head"><span class="ds-chapter__no">03</span><span class="ds-chapter__label">Decisions</span><span class="ds-chapter__pill">architecture and compliance</span></div>
+          <h2 class="ds-chapter__title">Three choices that shaped the product.</h2>
+          <div class="ds-decision">
+            <span class="ds-decision__label">Key decision</span>
+            <h3>Two WhatsApp channels, one webhook handler</h3>
+            <div class="ds-prose"><p>The QR Code channel (Evolution and Baileys) and the official Meta Cloud API come together in a single webhook handler. A proxy pool with rotation lowers the risk of numbers being blocked.</p></div>
+          </div>
+          <div class="ds-decision">
+            <span class="ds-decision__label">Key decision</span>
+            <h3>Multi-tenant with role-based access</h3>
+            <div class="ds-prose"><p>The organization is the tenant. Access follows 5 roles (owner, admin, manager, seller and viewer), and authentication combines JWT with API keys.</p></div>
+          </div>
+          <div class="ds-decision">
+            <span class="ds-decision__label">Key decision</span>
+            <h3>LGPD built into the campaign flow</h3>
+            <div class="ds-prose"><p>When someone asks to opt out, the opt-out is permanent and spreads to sibling leads, so the company is not contacted again through another record. LGPD is the Brazilian data protection law.</p></div>
+          </div>
+        </article>
+
+        <article class="ds-chapter" id="cap-quality" data-in>
+          <div class="ds-chapter__head"><span class="ds-chapter__no">04</span><span class="ds-chapter__label">Quality and operations</span><span class="ds-chapter__pill">tests and observability</span></div>
+          <h2 class="ds-chapter__title">Three layers of tests and production under watch.</h2>
+          <div class="ds-prose">
+            <ul>
+              <li>Vitest on the backend, 37 Jasmine and Karma specs on the front-end and 53 E2E specs with Playwright.</li>
+              <li>Prometheus with 3 exporters, 4 Grafana dashboards and Loki for logs. I use this data to investigate problems in production.</li>
+              <li>A workspace with 8 repositories: backend, front-end, nginx, sitemaps in Python, public API docs, widget, monitoring and internal agents.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ds-chapter" id="cap-screens" data-in>
+          <div class="ds-chapter__head"><span class="ds-chapter__no">05</span><span class="ds-chapter__label">Screens</span><span class="ds-chapter__pill">public pages</span></div>
+          <h2 class="ds-chapter__title">How the product presents itself.</h2>
+          <div class="ds-figs ds-figs--2">
+            <figure class="ds-fig"><div class="ds-fig__media"><img src="../../assets/img/buscalead/ai-sdr.webp" width="1400" height="875" loading="lazy" alt="Demo conversation between the BuscaLead AI agent and a lead on WhatsApp, with the four steps of the flow beside it"></div><figcaption class="ds-fig__cap"><b>AI agent.</b> The campaign goes out, the lead replies and the agent takes over. Demo conversation.</figcaption></figure>
+            <figure class="ds-fig"><div class="ds-fig__media"><img src="../../assets/img/buscalead/como-funciona.webp" width="1280" height="720" loading="lazy" alt="The five BuscaLead steps: create an account, define the audience, connect WhatsApp, send the campaign and let the AI qualify"></div><figcaption class="ds-fig__cap"><b>How it works.</b> Five steps, from creating an account to qualification done by the AI.</figcaption></figure>
+          </div>
+          <div class="ds-figs ds-figs--3">
+            <figure class="ds-fig"><div class="ds-fig__media"><img src="../../assets/img/buscalead/gerador-avancado.webp" width="1568" height="784" loading="lazy" alt="Free lead generator, advanced search tab with filters for registration status, CNAE, legal nature, state and city"></div><figcaption class="ds-fig__cap"><b>Free lead generator.</b> Public search with filters over the CNPJ base, no sign-up.</figcaption></figure>
+            <figure class="ds-fig"><div class="ds-fig__media"><img src="../../assets/img/buscalead/api-docs.webp" width="1568" height="784" loading="lazy" alt="BuscaLead public API portal with a sample call to search companies by CNAE and the JSON response"></div><figcaption class="ds-fig__cap"><b>Public API portal.</b> Sample call and response. The example data is fictional.</figcaption></figure>
+            <figure class="ds-fig"><div class="ds-fig__media"><img src="../../assets/img/buscalead/seo-estado.webp" width="1568" height="784" loading="lazy" alt="Programmatic SEO page with the active companies in Minas Gerais, statistics and the state's main CNAEs"></div><figcaption class="ds-fig__cap"><b>Programmatic SEO.</b> One page per state, sector and CNAE, generated from the base.</figcaption></figure>
+          </div>
+          <div class="ds-prose"><p>Screenshots of the product's public pages: sales page, lead generator, API portal and programmatic SEO pages. The chats shown use fictional names.</p></div>
+        </article>
+
+      </div>
+    </div>
+
+    <section class="ds-section" aria-label="Next">
+      <div class="ds-next">
+        <a class="ds-card ds-card--text" href="../index.html#cases">
+          <div class="ds-card__info">
+            <span class="ds-card__name">See the other cases</span>
+            <span class="ds-card__tags">Dr. Agro · Meu PetShop · SCCON</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="ds-section" aria-labelledby="talk">
+      <div class="ds-contact">
+        <h2 class="ds-contact__title" id="talk">Let's talk</h2>
+        <a class="ds-contact__mail" href="mailto:ufgdaniel@gmail.com">ufgdaniel@gmail.com</a>
+        <div class="ds-contact__links">
+          <a class="ds-btn" href="mailto:ufgdaniel@gmail.com">Send email</a>
+          <a class="ds-btn ds-btn--ghost" href="https://wa.me/5564999655333" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="ds-btn ds-btn--ghost" href="https://linkedin.com/in/danielfnz" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="ds-btn ds-btn--ghost" href="../../assets/cv/curriculo-daniel-teixeira-full-stack.pdf" download>Résumé (PDF, in Portuguese)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="ds-wrap"><footer class="ds-footer"><span>Daniel Teixeira · Monte Carmelo, Brazil</span><span>© 2026</span></footer></div>
+  <script src="../../ds/ds.js" defer></script>
+  <script src="../../site.js" defer></script>
+</body>
+</html>
