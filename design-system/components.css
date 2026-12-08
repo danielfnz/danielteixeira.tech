@@ -198,7 +198,7 @@ body {
 .ds-hero__lead { margin-top: clamp(24px, 4vh, 40px); }
 .ds-meta { display: flex; flex-wrap: wrap; gap: var(--ds-s4) var(--ds-s12); margin-top: var(--ds-s6); font-size: var(--ds-text-sm); }
 .ds-meta dt { color: var(--ds-ink-3); margin-bottom: var(--ds-s1); }
-@media (max-width: 767px) { .ds-hero__photo { display: none; } }   /* celular: sem retrato, o conteúdo sobe */
+@media (max-width: 767px) { .ds-hero__photo { aspect-ratio: 4 / 3; max-height: 280px; } }   /* celular: retrato mais baixo, abaixo do texto */
 @media (min-width: 768px) {
   .ds-hero { grid-template-columns: 7fr 4fr; align-items: center; gap: clamp(32px, 5vw, 64px); }
   .ds-hero__photo { width: 100%; max-height: clamp(400px, calc(100vh - 420px), 620px); }
