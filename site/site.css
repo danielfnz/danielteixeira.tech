@@ -105,3 +105,6 @@ html.has-intro .ds-hero__photo { animation-delay: 1.9s; }
 
 /* Borda suave por cima da miniatura (a imagem cobre o fundo, então a linha vai num ::after) */
 .ds-card__media::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ds-ink) 16%, transparent); pointer-events: none; }
+
+/* Retrato do hero: no celular (4:3) ancora no topo para manter o rosto no recorte */
+@media (max-width: 767px) { .ds-hero__photo img { object-position: center 12%; } }
