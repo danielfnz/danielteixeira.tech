@@ -18,9 +18,8 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <script>try{if(!sessionStorage.getItem("site-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("has-intro");sessionStorage.setItem("site-intro","1")}}catch(e){}</script>
   <script>try{var t=localStorage.getItem('ds-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com/">
-  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="preload" href="../assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../ds/tokens.css">
   <link rel="stylesheet" href="../ds/components.css">
   <link rel="stylesheet" href="../ds/case.css">
@@ -86,7 +85,7 @@
           <a class="ds-btn ds-btn--ghost" href="../assets/cv/curriculo-daniel-teixeira-full-stack.pdf" download>Download résumé (in Portuguese)</a>
         </div>
       </div>
-      <div class="ds-hero__photo"><img src="../assets/img/retrato.webp" width="1376" height="1824" alt="Portrait of Daniel Teixeira, full stack developer, holding a laptop" fetchpriority="high"></div>
+      <div class="ds-hero__photo"><img src="../assets/img/retrato-768.webp" srcset="../assets/img/retrato-480.webp 480w, ../assets/img/retrato-768.webp 768w, ../assets/img/retrato-1100.webp 1100w" sizes="(min-width: 900px) 634px, calc(100vw - 48px)" width="1376" height="1824" alt="Portrait of Daniel Teixeira, full stack developer, holding a laptop" fetchpriority="high"></div>
     </section>
 
     <section class="ds-section" aria-label="Numbers" data-in>

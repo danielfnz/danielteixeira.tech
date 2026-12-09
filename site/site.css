@@ -1,5 +1,10 @@
 /* Ajustes do site. Não edite ds/. Aqui só entram a identidade própria e correções de página. */
 
+/* Fontes próprias (sem Google Fonts): variáveis, só o subconjunto latino */
+@font-face { font-family: "Geist"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(assets/fonts/geist-latin.woff2) format("woff2"); }
+@font-face { font-family: "Geist Mono"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(assets/fonts/geist-mono-latin.woff2) format("woff2"); }
+
+
 :root { --ds-ink-3: #6b6b65; }                 /* ink-3 do sistema dá 3,2:1; este dá 4,7:1 sobre bg-2 */
 [data-theme="dark"] { --ds-ink-3: #85857e; }   /* sistema: 3,8:1; este: 4,7:1 sobre bg-2 */
 
@@ -32,6 +37,8 @@ a.ds-card--text:hover .ds-card__info { background: var(--ds-bg-2); }
 
 /* ---------- Animações ---------- */
 @keyframes site-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* Topo da home: só transform. Sem opacity 0, o texto e o retrato pintam já no primeiro frame (FCP/LCP) e o contraste é medido no valor final */
+@keyframes site-rise-t { from { transform: translateY(14px); } to { transform: none; } }
 @keyframes site-intro-in { to { transform: translateY(0); } }
 @keyframes site-intro-letter-out { to { transform: translateY(-110%); } }
 @keyframes site-intro-out { to { transform: translateY(-100%); visibility: hidden; } }
@@ -50,12 +57,12 @@ html.has-intro .site-intro {
 .site-intro__sp { width: 0.25em; }
 
 /* Topo da home: o conteúdo sobe em sequência ao carregar (depois da abertura, se houver) */
-.ds-js .ds-hero > div > * { animation: site-rise 0.7s var(--ds-ease) both; animation-delay: calc(var(--n, 0) * 90ms); }
+.ds-js .ds-hero > div > * { animation: site-rise-t 0.7s var(--ds-ease) both; animation-delay: calc(var(--n, 0) * 90ms); }
 .ds-js .ds-hero > div > :nth-child(1) { --n: 0; } .ds-js .ds-hero > div > :nth-child(2) { --n: 1; }
 .ds-js .ds-hero > div > :nth-child(3) { --n: 2; } .ds-js .ds-hero > div > :nth-child(4) { --n: 3; }
 .ds-js .ds-hero > div > :nth-child(5) { --n: 4; } .ds-js .ds-hero > div > :nth-child(6) { --n: 5; }
 html.has-intro .ds-hero > div > * { animation-delay: calc(1.7s + var(--n, 0) * 90ms); }
-.ds-js .ds-hero__photo { animation: site-rise 0.9s var(--ds-ease) 0.2s both; }
+.ds-js .ds-hero__photo { animation: site-rise-t 0.9s var(--ds-ease) 0.2s both; }
 html.has-intro .ds-hero__photo { animation-delay: 1.9s; }
 
 /* Filhos entram em sequência quando a seção aparece */
