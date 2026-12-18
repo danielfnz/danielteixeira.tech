@@ -218,7 +218,8 @@ html.has-intro .ds-hero__photo { animation-delay: 1.9s; }
 .site-diag__foot { display: flex; flex-wrap: wrap; gap: var(--ds-s4); align-items: center; justify-content: space-between; padding-top: var(--ds-s6); border-top: 1px solid var(--ds-line); }
 .site-diag__trust { font-size: var(--ds-text-xs); color: var(--ds-ink-3); }
 .site-diag__btns { display: flex; gap: var(--ds-s3); margin-left: auto; }
-.site-diag__done { padding: var(--ds-s8); border: 1px solid var(--ds-line); border-radius: var(--ds-r-md); font-size: var(--ds-text-lg); }
+.site-diag__done { display: grid; gap: var(--ds-s4); align-content: start; padding: var(--ds-s8); border: 1px solid var(--ds-line); border-radius: var(--ds-r-md); background: var(--ds-bg-2); outline: none; }
+.site-diag__btns--done { margin-left: 0; flex-wrap: wrap; }
 .site-diag__done[hidden], .site-diag__card[hidden], .site-diag__step[hidden] { display: none; }
 @media (min-width: 900px) {
   .site-diag { grid-template-columns: 1fr 1.15fr; gap: var(--ds-s16); }

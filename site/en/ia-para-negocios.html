@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="../ds/tokens.css">
   <link rel="stylesheet" href="../ds/components.css">
   <link rel="stylesheet" href="../ds/case.css">
-  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../site.css?v=3">
   <link rel="canonical" href="https://danielteixeira.tech/en/ia-para-negocios">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Daniel Teixeira">
@@ -68,7 +68,7 @@
         <a href="#projetos">Projects</a>
         <a href="#diagnostico">Diagnosis</a>
         <a href="#contato">Contact</a>
-        <a class="ds-lang" href="../ia-para-negocios.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT: ler esta página em português">PT</a>
+        <a class="ds-lang" href="../ia-para-negocios" hreflang="pt-BR" lang="pt-BR" aria-label="PT: ler esta página em português">PT</a>
         <button type="button" class="ds-theme" data-ds-theme aria-label="Toggle light and dark theme"><svg class="ds-theme__lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="ds-theme__sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
       </nav>
       <button type="button" class="ds-menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -226,7 +226,7 @@
         <div class="site-diag__intro">
           <h2 class="ds-section__title site-diag__title">Answer 3 steps and start the conversation with the diagnosis in hand.</h2>
           <p class="ds-lead">It takes about 2 minutes. With your answers I understand your situation and start the WhatsApp conversation already knowing what matters for your business, without wasting time on basic questions.</p>
-          <ul class="site-diag__list"><li>A direct X-ray of your current digital presence: what looks amateur or blocks orders on mobile.</li><li>Scope, contracted timeline and a fixed price: so you can decide clearly whether it makes sense to move forward.</li></ul>
+          <ul class="site-diag__list"><li>A personal reply, straight from me, no salesperson in between.</li><li>A first conversation with no commitment.</li><li>A plan with priorities and an estimated investment, so you can decide whether it makes sense to move forward.</li></ul>
           <p class="site-diag__direct">Prefer to talk right now? <a class="ds-link" href="https://wa.me/5511955040424?text=Hi%20Daniel%21%20I%20saw%20you%20on%20the%20billboard%20and%20I%20would%20like%20to%20understand%20how%20AI%20can%20help%20my%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener" data-wa>Message me on WhatsApp</a></p>
         </div>
         <form class="site-diag__card" id="diag" novalidate data-lang="en">
@@ -268,7 +268,12 @@
             <span class="site-diag__btns"><button type="button" class="ds-btn ds-btn--ghost" data-diag-back hidden>Back</button><button type="button" class="ds-btn" data-diag-next>Continue</button></span>
           </div>
         </form>
-        <p class="site-diag__done" data-diag-done hidden role="status">Done! Opening WhatsApp with your answers. <a class="ds-link" href="https://wa.me/5511955040424?text=Hi%20Daniel%21%20I%20saw%20you%20on%20the%20billboard%20and%20I%20would%20like%20to%20understand%20how%20AI%20can%20help%20my%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener" data-diag-link>If it did not open, tap here</a></p>
+        <div class="site-diag__done" data-diag-done hidden role="status" tabindex="-1">
+          <h3 class="site-diag__q">One last tap: send the message.</h3>
+          <p class="site-diag__hint">WhatsApp opened with your answers already written. Tap send and I will reply there.</p>
+          <div class="site-diag__btns site-diag__btns--done"><a class="ds-btn" href="#" target="_blank" rel="noopener" data-diag-link>Open WhatsApp again</a><button type="button" class="ds-btn ds-btn--ghost" data-diag-copy data-copied="Message copied">Copy the message</button></div>
+          <p class="site-diag__note">No WhatsApp on this device? Copy the message and send it to +55 11 95504-0424.</p>
+        </div>
       </div>
     </section>
 
@@ -335,7 +340,7 @@
       new IntersectionObserver(function (es) { st.end = es[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -30% 0px' }).observe(end);
     })();
   </script>
-  <script src="../diagnostico.js?v=2" defer></script>
+  <script src="../diagnostico.js?v=3" defer></script>
   <script src="../ds/ds.js" defer></script>
   <script src="../site.js" defer></script>
 </body>

@@ -65,7 +65,13 @@
     track('ia_diagnostico_complete');
     try { if (window.fbq) fbq('track', 'Lead'); } catch (e) {}
     var link = done.querySelector('[data-diag-link]'); link.href = url;
-    form.hidden = true; done.hidden = false;
+    var msg = message(); var cp = done.querySelector('[data-diag-copy]');
+    cp.onclick = function () {
+      var ok = function () { cp.textContent = cp.getAttribute('data-copied'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).then(ok, fallback); else fallback();
+      function fallback() { var t = document.createElement('textarea'); t.value = msg; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) {} document.body.removeChild(t); }
+    };
+    form.hidden = true; done.hidden = false; done.focus({ preventScroll: true });
     var w = window.open(url, '_blank');   // com 'noopener' o retorno seria sempre null
     if (w) { try { w.opener = null; } catch (e) {} } else { location.href = url; }
   });
