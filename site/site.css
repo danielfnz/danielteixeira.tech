@@ -123,3 +123,4 @@ html.has-intro .ds-hero__photo { animation-delay: 1.9s; }
 
 /* Fluxo de 3 passos (o do sistema tem 5 colunas) */
 @media (min-width: 900px) { .ds-flow--3 { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .ds-pillars--4 { grid-template-columns: repeat(4, 1fr); } }
