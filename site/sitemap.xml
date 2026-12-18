@@ -31,5 +31,15 @@
   <url>
     <loc>https://danielteixeira.tech/ia-para-negocios</loc>
     <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://danielteixeira.tech/ia-para-negocios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielteixeira.tech/en/ia-para-negocios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielteixeira.tech/ia-para-negocios"/>
+  </url>
+  <url>
+    <loc>https://danielteixeira.tech/en/ia-para-negocios</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://danielteixeira.tech/ia-para-negocios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://danielteixeira.tech/en/ia-para-negocios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://danielteixeira.tech/ia-para-negocios"/>
   </url>
 </urlset>
