@@ -138,6 +138,7 @@ def page(data, *, path, title, description, image, image_alt, body, contact):
   <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{asset('ds/tokens.css')}">
   <link rel="stylesheet" href="{asset('ds/components.css')}">
+  <link rel="stylesheet" href="{asset('ds/case.css')}">
   <link rel="stylesheet" href="{asset('site.css')}">
   <link rel="stylesheet" href="{asset('vitrine.css')}">
 {tracking}</head>
@@ -186,24 +187,27 @@ def area_page(data):
     for i, c in enumerate(data["categorias"]):
         first = c["sites"][0]
         cover = f"{base}/{c['slug']}/{first['slug']}/capa-computador.jpg"
-        cards.append(f"""      <li class="vt-item" data-lado>
-        <article class="vt-cat">
-          <div class="vt-cat__img">{img(cover, 1280, 800, f"Modelo {first['nome']} aberto no computador", i == 0)}</div>
-          <div class="vt-cat__txt">
-            <h2 class="vt-name"><a class="vt-link" href="{base}/{c['slug']}">{e(c['nome'])}</a></h2>
-            <p>{count(len(c['sites']))}</p>
-          </div>
-        </article>
-      </li>""")
+        cards.append(f"""        <li data-lado>
+          <a class="ds-card" href="{base}/{c['slug']}">
+            <div class="ds-card__media">{img(cover, 1280, 800, f"Modelo {first['nome']} aberto no computador", i == 0)}</div>
+            <div class="ds-card__info">
+              <h3 class="ds-card__name">{e(c['nome'])}</h3>
+              <span class="ds-card__tags">{count(len(c['sites']))}</span>
+            </div>
+          </a>
+        </li>""")
     first_cat = data["categorias"][0]
     first = first_cat["sites"][0]
     body = f"""    <section class="vt-top">
-      <h1 class="vt-title">{e(area['nome'])}</h1>
-      <p class="vt-lead">{e(area['descricao'])}</p>
+      <h1 class="ds-display">{e(area['nome'])}</h1>
+      <p class="ds-lead">{e(area['descricao'])}</p>
     </section>
-    <ul class="vt-cats">
+    <section class="ds-section">
+      <div class="ds-section__head"><h2 class="ds-section__title">Categorias</h2></div>
+      <ul class="ds-cards ds-cards--2">
 {chr(10).join(cards)}
-    </ul>"""
+      </ul>
+    </section>"""
     return page(data, path=base, title=area["nome"], description=area["descricao"],
                 image=f"{base}/{first_cat['slug']}/{first['slug']}/capa-computador.jpg",
                 image_alt=f"Modelo {first['nome']} aberto no computador", body=body, contact="/#contato")
@@ -215,32 +219,37 @@ def category_page(data, c):
     cards = []
     for i, s in enumerate(c["sites"]):
         url = f"{base}/{s['slug']}/"
-        cards.append(f"""      <li class="vt-item" data-lado>
-        <article class="vt-site">
-          <div class="vt-shots">
-            {img(url + 'capa-computador.jpg', 1280, 800, f"Modelo {s['nome']} aberto no computador", i == 0, 'vt-shots__pc')}
-            {img(url + 'capa-celular.jpg', 780, 1688, f"Modelo {s['nome']} aberto no celular", i == 0, 'vt-shots__cel')}
-          </div>
-          <div class="vt-site__txt">
-            <h2 class="vt-name">{e(s['nome'])}</h2>
-            <p>{e(s['descricao'])}</p>
-            <a class="ds-btn vt-link" href="{url}" aria-label="Abrir site: {e(s['nome'])}">Abrir site</a>
-          </div>
-        </article>
-      </li>""")
+        cards.append(f"""        <li data-lado>
+          <a class="ds-card" href="{url}">
+            <div class="vt-shots">
+              <div class="ds-card__media">{img(url + 'capa-computador.jpg', 1280, 800, f"Modelo {s['nome']} aberto no computador", i == 0)}</div>
+              {img(url + 'capa-celular.jpg', 780, 1688, f"Modelo {s['nome']} aberto no celular", i == 0, 'vt-shots__cel')}
+            </div>
+            <div class="ds-card__info">
+              <h3 class="ds-card__name">{e(s['nome'])}</h3>
+              <p class="ds-card__desc">{e(s['descricao'])}</p>
+              <span class="ds-btn">Abrir site</span>
+            </div>
+          </a>
+        </li>""")
     msg = f"Olá, Daniel! Vi os modelos de {c['nome']} e quero saber mais."
     body = f"""    <section class="vt-top">
-      <a class="vt-back" href="/{area['slug']}"><span aria-hidden="true">←</span> Todas as categorias</a>
-      <h1 class="vt-title">{e(c['titulo'])}</h1>
-      <p class="vt-lead">{e(c['descricao'])}</p>
+      <a class="ds-ch__back" href="/{area['slug']}"><span aria-hidden="true">←</span> Todas as categorias</a>
+      <h1 class="ds-display">{e(c['titulo'])}</h1>
+      <p class="ds-lead">{e(c['descricao'])}</p>
       <p class="vt-note">Estes são sites de demonstração. As empresas, as pessoas e os dados são fictícios.</p>
     </section>
-    <ul class="vt-sites">
+    <section class="ds-section">
+      <div class="ds-section__head"><h2 class="ds-section__title">Modelos</h2></div>
+      <ul class="ds-cards ds-cards--2">
 {chr(10).join(cards)}
-    </ul>
-    <section class="vt-end" id="contato">
-      <h2 class="vt-title">Quer um site assim?</h2>
-      <a class="ds-btn" href="{e(wa(data, msg))}" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </ul>
+    </section>
+    <section class="ds-section" id="contato">
+      <div class="ds-contact">
+        <h2 class="ds-headline">Quer um site assim?</h2>
+        <div class="ds-contact__links"><a class="ds-btn" href="{e(wa(data, msg))}" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+      </div>
     </section>"""
     first = c["sites"][0]
     return page(data, path=base, title=c["titulo"], description=c["descricao"],
