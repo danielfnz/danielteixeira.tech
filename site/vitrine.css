@@ -1,0 +1,58 @@
+/* Área de modelos de sites (/sites). As páginas são geradas por build_sites.py.
+   Texto de leitura em 18px e nada abaixo de 16px, inclusive menu e rodapé. */
+.vt { font-size: 18px; padding-bottom: 0; }
+.vt main { overflow-x: clip; padding-bottom: clamp(64px, 10vh, 112px); }
+.vt .ds-nav__links, .vt .ds-footer, .vt .ds-brand, .vt .ds-menu a { font-size: 16px; }
+.vt .ds-nav__links { align-items: center; gap: 24px; }
+.vt .ds-nav__links a { white-space: nowrap; }
+.vt .ds-nav__links a[aria-current] { color: var(--ds-ink); }
+.vt .ds-footer { color: var(--ds-ink-2); }
+.vt .ds-btn { min-height: 52px; padding-inline: 28px; font-size: 18px; }
+
+.vt-top { padding-block: clamp(32px, 6vw, 72px) clamp(32px, 5vw, 64px); }
+.vt-title { max-width: 18ch; font-size: clamp(36px, 5.4vw, 68px); font-weight: 600; line-height: 1.05; letter-spacing: -0.035em; text-wrap: balance; }
+.vt-lead { max-width: 46ch; margin-top: 20px; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.5; color: var(--ds-ink-2); text-wrap: pretty; }
+.vt-back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-bottom: 16px; color: var(--ds-ink-2); }
+.vt-back:hover { color: var(--ds-ink); }
+.vt-note { width: fit-content; text-wrap: pretty; margin-top: 28px; padding: 16px 20px; border-radius: var(--ds-r-md); background: var(--ds-bg-2); color: var(--ds-ink); }
+.vt-name { font-size: clamp(26px, 2.8vw, 38px); font-weight: 600; line-height: 1.15; letter-spacing: -0.025em; text-wrap: balance; }
+
+/* O card inteiro é clicável: o link cresce por cima dele */
+.vt-cat, .vt-site { position: relative; }
+.vt-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--ds-r-md); }
+.vt-link:focus-visible { outline: none; }
+.vt-link:focus-visible::after { outline: 3px solid var(--ds-ink); outline-offset: 6px; }
+.vt-link.ds-btn:active { transform: none; }   /* transform prenderia a área clicável no botão */
+
+/* Categorias */
+.vt-cats { display: grid; gap: 48px 32px; }
+.vt-cat__img { overflow: hidden; border-radius: var(--ds-r-md); background: var(--ds-bg-2); box-shadow: 0 0 0 1px var(--ds-line); }
+.vt-cat__img img { width: 100%; height: auto; transition: transform var(--ds-slow) var(--ds-ease); }
+.vt-cat__txt { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; margin-top: 20px; }
+.vt-cat__txt p { color: var(--ds-ink-2); }
+
+/* Prévias: computador com o celular por cima */
+.vt-sites { display: grid; gap: clamp(64px, 9vw, 120px); }
+.vt-site { display: grid; gap: 28px; }
+.vt-shots { position: relative; padding: 0 5% 7% 0; }
+.vt-shots__pc { width: 100%; height: auto; border-radius: var(--ds-r-md); box-shadow: 0 0 0 1px var(--ds-line); }
+.vt-shots__cel { position: absolute; right: 0; bottom: 0; width: 23%; height: auto; border-radius: clamp(10px, 1.6vw, 20px); box-shadow: 0 0 0 clamp(3px, 0.4vw, 5px) #111110, 0 12px 32px rgba(0, 0, 0, 0.28); transition: transform var(--ds-slow) var(--ds-ease); }
+.vt-site__txt p { max-width: 38ch; margin-top: 12px; color: var(--ds-ink-2); text-wrap: pretty; }
+.vt-site__txt .ds-btn { margin-top: 24px; }
+
+.vt-end { display: grid; justify-items: start; gap: 28px; margin-top: clamp(72px, 10vw, 136px); padding-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--ds-line); }
+
+@media (max-width: 767px) { .vt-site__txt .ds-btn, .vt-end .ds-btn { width: 100%; } }
+@media (min-width: 768px) { .vt-cats { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) {
+  .vt-site { grid-template-columns: 1.7fr 1fr; align-items: center; gap: 56px; }
+  .vt-sites > :nth-child(even) .vt-site { grid-template-columns: 1fr 1.7fr; }
+  .vt-sites > :nth-child(even) .vt-shots { order: 2; }
+}
+/* Tablet: os seis links não cabem em 16px ao lado do nome; saem os dois menos úteis para quem procura um site */
+@media (min-width: 768px) and (max-width: 899px) { .vt .ds-nav__links a:is([href="/#experiencia"], [href="/#habilidades"]) { display: none; } }
+@media (hover: hover) {
+  .vt-cat:hover .vt-cat__img img { transform: scale(1.03); }
+  .vt-site:hover .vt-shots__cel { transform: translateY(-8px); }
+}
+@media (prefers-reduced-motion: reduce) { .vt-cat__img img, .vt-shots__cel { transition: none; transform: none !important; } }

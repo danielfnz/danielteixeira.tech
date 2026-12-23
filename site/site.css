@@ -240,3 +240,6 @@ html.has-intro .ds-hero__photo { animation-delay: 1.9s; }
 #diagnostico .site-field input { background: var(--ds-bg); }
 #diagnostico .site-diag__err { color: #ff8a80; }
 @media (min-width: 900px) { #diagnostico { padding: var(--ds-s16) var(--ds-s12); } }
+
+/* Tablet: o menu com seis links cabe em uma linha */
+@media (min-width: 768px) and (max-width: 899px) { .ds-nav__in { gap: var(--ds-s4); } .ds-nav__links { gap: 16px; } .ds-nav__links a, .ds-brand { white-space: nowrap; } }

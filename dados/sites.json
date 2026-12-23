@@ -1,0 +1,47 @@
+{
+  "dominio": "https://danielteixeira.tech",
+  "whatsapp": "5511955040424",
+  "area": {
+    "slug": "sites",
+    "nome": "Sites",
+    "descricao": "Escolha o seu segmento e veja modelos prontos para adaptar."
+  },
+  "categorias": [
+    {
+      "slug": "clinicas",
+      "nome": "Clínicas de estética",
+      "titulo": "Sites para clínicas de estética",
+      "descricao": "Modelos prontos para adaptar com o nome, as cores, as fotos e a equipe da sua clínica.",
+      "sites": [
+        {
+          "slug": "harmonizacao-facial",
+          "nome": "Harmonização facial",
+          "descricao": "A rolagem move a seringa, a gota e a cena final, como em um filme."
+        },
+        {
+          "slug": "pele-e-bem-estar",
+          "nome": "Pele e bem-estar",
+          "descricao": "Visual claro, com um frasco em 3D que gira, abre e muda de cor a cada tratamento."
+        }
+      ]
+    },
+    {
+      "slug": "dentistas",
+      "nome": "Dentistas",
+      "titulo": "Sites para dentistas",
+      "descricao": "Modelos prontos para adaptar com as especialidades, as fotos e a equipe do seu consultório.",
+      "sites": [
+        {
+          "slug": "implantes-e-odontologia",
+          "nome": "Implantes e odontologia",
+          "descricao": "As três partes de um implante se encaixam na abertura do site."
+        },
+        {
+          "slug": "odontopediatria",
+          "nome": "Odontopediatria",
+          "descricao": "Colorido e alegre, com escova animada."
+        }
+      ]
+    }
+  ]
+}
