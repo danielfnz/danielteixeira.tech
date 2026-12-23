@@ -1,0 +1,1099 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#cta-foto\" for x between 2.40s and 2.45s.",
+        "selector": "#cta-foto",
+        "dataAttributes": {},
+        "sourceFile": "/home/daniel/Documentos/portifolio/outdoor/motion/compositions/cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 25,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.944,
+        "selector": "#ap-pos > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 389.75,
+          "right": 698.91,
+          "bottom": 471.35,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "containerSelector": "#ap-pos > span:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 300,
+          "right": 698.91,
+          "bottom": 381.59,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "overflow": {
+          "bottom": 89.76
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 389.75,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "firstSeen": 0.944,
+        "lastSeen": 8.5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.944,
+          8.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.944,
+        "selector": "#ap-pos > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 471.35,
+          "right": 698.91,
+          "bottom": 552.94,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "containerSelector": "#ap-pos > span:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 381.59,
+          "right": 698.91,
+          "bottom": 463.19,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "overflow": {
+          "bottom": 89.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 471.35,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "firstSeen": 0.944,
+        "lastSeen": 8.5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.944,
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 88,
+          "top": 52,
+          "right": 161.48,
+          "bottom": 63.31,
+          "width": 73.48,
+          "height": 11.31
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "D",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 52,
+          "width": 73.48,
+          "height": 11.31
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(1) > span:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 161.48,
+          "top": 52,
+          "right": 219.73,
+          "bottom": 63.31,
+          "width": 58.25,
+          "height": 11.31
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "a",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 161.48,
+          "y": 52,
+          "width": 58.25,
+          "height": 11.31
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(1) > span:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 219.73,
+          "top": 52,
+          "right": 280.89,
+          "bottom": 63.31,
+          "width": 61.16,
+          "height": 11.31
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "n",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 219.73,
+          "y": 52,
+          "width": 61.16,
+          "height": 11.31
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(1) > span:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 280.89,
+          "top": 52,
+          "right": 304.53,
+          "bottom": 63.31,
+          "width": 23.64,
+          "height": 11.31
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "i",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 280.89,
+          "y": 52,
+          "width": 23.64,
+          "height": 11.31
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(1) > span:nth-of-type(5)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 304.53,
+          "top": 52,
+          "right": 364.02,
+          "bottom": 73.09,
+          "width": 59.49,
+          "height": 21.09
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "e",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 304.53,
+          "y": 52,
+          "width": 59.49,
+          "height": 21.09
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(1) > span:nth-of-type(6)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 364.02,
+          "top": 52,
+          "right": 390.56,
+          "bottom": 86.55,
+          "width": 26.54,
+          "height": 34.55
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "l",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 364.02,
+          "y": 52,
+          "width": 26.54,
+          "height": 34.55
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 88,
+          "top": 157.27,
+          "right": 146.58,
+          "bottom": 203.92,
+          "width": 58.58,
+          "height": 46.65
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "T",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 157.27,
+          "width": 58.58,
+          "height": 46.65
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 146.58,
+          "top": 157.27,
+          "right": 206.06,
+          "bottom": 214.77,
+          "width": 59.48,
+          "height": 57.5
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "e",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 146.58,
+          "y": 157.27,
+          "width": 59.48,
+          "height": 57.5
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 206.06,
+          "top": 157.27,
+          "right": 229.7,
+          "bottom": 224.46,
+          "width": 23.64,
+          "height": 67.19
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "i",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 206.06,
+          "y": 157.27,
+          "width": 23.64,
+          "height": 67.19
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 229.7,
+          "top": 157.27,
+          "right": 292.66,
+          "bottom": 233.06,
+          "width": 62.96,
+          "height": 75.79
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "x",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 229.7,
+          "y": 157.27,
+          "width": 62.96,
+          "height": 75.79
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(5)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 292.66,
+          "top": 157.27,
+          "right": 352.14,
+          "bottom": 240.66,
+          "width": 59.48,
+          "height": 83.39
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "e",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 292.66,
+          "y": 157.27,
+          "width": 59.48,
+          "height": 83.39
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(6)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 352.14,
+          "top": 157.27,
+          "right": 375.78,
+          "bottom": 247.35,
+          "width": 23.64,
+          "height": 90.08
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "i",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 352.14,
+          "y": 157.27,
+          "width": 23.64,
+          "height": 90.08
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(7)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 375.78,
+          "top": 157.27,
+          "right": 414.88,
+          "bottom": 253.19,
+          "width": 39.1,
+          "height": 95.92
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "r",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 375.78,
+          "y": 157.27,
+          "width": 39.1,
+          "height": 95.92
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-nome > span:nth-of-type(2) > span:nth-of-type(8)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 414.88,
+          "top": 157.27,
+          "right": 473.13,
+          "bottom": 258.27,
+          "width": 58.25,
+          "height": 101
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "a",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 414.88,
+          "y": 157.27,
+          "width": 58.25,
+          "height": 101
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-pos > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 88,
+          "top": 348.74,
+          "right": 523.23,
+          "bottom": 410.74,
+          "width": 435.23,
+          "height": 62
+        },
+        "containerSelector": "#ap-pos > span:nth-of-type(2)",
+        "text": "para Negócios",
+        "fixHint": "Text is 435px x 62px inside 611px x 82px and overflows by up to 33px; increase the container height to at least ~114px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 88,
+          "top": 381.59,
+          "right": 698.91,
+          "bottom": 463.19,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "overflow": {
+          "top": 32.85
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 348.74,
+          "width": 435.23,
+          "height": 62
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-pos > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 88,
+          "top": 381.59,
+          "right": 523.23,
+          "bottom": 418.74,
+          "width": 435.23,
+          "height": 37.15
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "para Negócios",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 381.59,
+          "width": 435.23,
+          "height": 37.15
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#ap-badge-last",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 118,
+          "top": 760.25,
+          "right": 512.59,
+          "bottom": 807.25,
+          "width": 394.59,
+          "height": 47
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "Inteligência de mercado",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 118,
+          "y": 760.25,
+          "width": 394.59,
+          "height": 47
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#cta-h > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 88,
+          "top": 132.2,
+          "right": 672.45,
+          "bottom": 132.8,
+          "width": 584.45,
+          "height": 0.6
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "Aponte a câmera para",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 132.2,
+          "width": 584.45,
+          "height": 0.6
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#cta-h > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 88,
+          "top": 209,
+          "right": 842.44,
+          "bottom": 209.59,
+          "width": 754.44,
+          "height": 0.59
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "o QR Code e descubra como",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 209,
+          "width": 754.44,
+          "height": 0.59
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#cta-h > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 88,
+          "top": 285.79,
+          "right": 776.94,
+          "bottom": 286.39,
+          "width": 688.94,
+          "height": 0.6
+        },
+        "containerSelector": "#cta-wipe",
+        "text": "posso ajudar seu negócio.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 285.79,
+          "width": 688.94,
+          "height": 0.6
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#cta-h > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 135.2,
+          "right": 928,
+          "bottom": 207.2,
+          "width": 840,
+          "height": 72
+        },
+        "containerSelector": "#cta-h > span:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 56,
+          "right": 928,
+          "bottom": 132.8,
+          "width": 840,
+          "height": 76.8
+        },
+        "overflow": {
+          "bottom": 74.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 135.2,
+          "width": 840,
+          "height": 72
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#cta-h > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 212,
+          "right": 928,
+          "bottom": 284,
+          "width": 840,
+          "height": 72
+        },
+        "containerSelector": "#cta-h > span:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 132.8,
+          "right": 928,
+          "bottom": 209.59,
+          "width": 840,
+          "height": 76.8
+        },
+        "overflow": {
+          "bottom": 74.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 212,
+          "width": 840,
+          "height": 72
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.5,
+        "selector": "#cta-h > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 288.79,
+          "right": 928,
+          "bottom": 360.79,
+          "width": 840,
+          "height": 72
+        },
+        "containerSelector": "#cta-h > span:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 209.59,
+          "right": 928,
+          "bottom": 286.39,
+          "width": 840,
+          "height": 76.8
+        },
+        "overflow": {
+          "bottom": 74.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 288.79,
+          "width": 840,
+          "height": 72
+        },
+        "firstSeen": 8.5,
+        "lastSeen": 8.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.5
+        ]
+      }
+    ],
+    "duration": 17,
+    "samples": [
+      0.944,
+      2.833,
+      4.722,
+      6.611,
+      8.5,
+      10.389,
+      12.278,
+      14.167,
+      16.056,
+      16.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 25,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.944,
+      4.722,
+      8.5,
+      12.278,
+      16.056
+    ],
+    "checked": 64,
+    "passed": 64
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 17 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 25 px (2.6% of the 960 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"WhatsApp\" at 22 px: set reading text to at least 25 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "WhatsApp",
+        "selector": "#cta-contato > li:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 114.34,
+          "y": 763,
+          "width": 119.68,
+          "height": 28
+        },
+        "time": 10,
+        "times": [
+          10,
+          10.75
+        ],
+        "fontPx": 22,
+        "floorPx": 25,
+        "seconds": 7,
+        "elements": [
+          {
+            "selector": "#cta-contato > li:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "WhatsApp",
+            "fontPx": 22,
+            "time": 10,
+            "seconds": 7
+          },
+          {
+            "selector": "#cta-contato > li:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Site",
+            "fontPx": 22,
+            "time": 10.75,
+            "seconds": 6.25
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 136
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

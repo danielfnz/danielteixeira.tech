@@ -1,0 +1,74 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; font-weight: 100 900; src: url("assets/fonts/geist-latin.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; font-family: var(--ds-font); color: var(--ds-ink); }
+    /* máscaras: o texto sobe por dentro de uma janela (só transform + opacity) */
+    .ap-mask { display: block; overflow: hidden; }
+    .ap-nome { position: absolute; left: 88px; top: 52px; font-size: 112px; line-height: .94; font-weight: 500; letter-spacing: -.045em; }
+    .ap-nome .ap-mask { padding: 0 .06em .04em 0; margin-bottom: -.04em; }
+    .ap-l { display: inline-block; will-change: transform; }
+    .ap-pos { position: absolute; left: 88px; top: 300px; font-size: 68px; line-height: 1.2; font-weight: 500; letter-spacing: -.025em; }
+    .ap-pos .ap-line { display: block; }
+    .ap-rule { position: absolute; left: 88px; top: 486px; width: 640px; height: 2px; background: var(--ds-line); transform-origin: 0 50%; }
+    .ap-areas { position: absolute; left: 88px; top: 512px; width: 800px; list-style: none; display: flex; flex-wrap: wrap; gap: 16px; }
+    .ap-badge { display: inline-flex; align-items: center; height: 68px; padding: 0 28px; font-size: 36px; font-weight: 500; letter-spacing: -.01em; color: var(--ds-ink); background: #eaf6ec; border: 2px solid #bfe3c5; border-radius: 999px; white-space: nowrap; will-change: transform; }
+    #ap-retrato { position: absolute; right: -104px; bottom: -48px; height: 1000px; }
+    #ap-retrato img { display: block; height: 1000px; width: auto; }
+  </style>
+  <div id="root" data-composition-id="apresentacao" data-width="1440" data-height="960">
+    <h1 class="ap-nome" id="ap-nome" data-layout-allow-overflow>
+      <span class="ap-mask"><span class="ap-l">D</span><span class="ap-l">a</span><span class="ap-l">n</span><span class="ap-l">i</span><span class="ap-l">e</span><span class="ap-l">l</span></span>
+      <span class="ap-mask"><span class="ap-l">T</span><span class="ap-l">e</span><span class="ap-l">i</span><span class="ap-l">x</span><span class="ap-l">e</span><span class="ap-l">i</span><span class="ap-l">r</span><span class="ap-l">a</span></span>
+    </h1>
+    <p class="ap-pos" id="ap-pos">
+      <span class="ap-mask"><span class="ap-line">Inteligência Artificial</span></span>
+      <span class="ap-mask"><span class="ap-line">para Negócios</span></span>
+    </p>
+    <div class="ap-rule" id="ap-rule"></div>
+    <ul class="ap-areas" id="ap-areas">
+      <li class="ap-badge">Agentes de IA</li>
+      <li class="ap-badge">Melhoria de processos</li>
+      <li class="ap-badge">Diagnóstico e estratégia empresarial</li>
+      <li class="ap-badge">Prospecção de clientes</li>
+      <li class="ap-badge" id="ap-badge-last">Inteligência de mercado</li>
+    </ul>
+    <div id="ap-retrato" data-layout-allow-overflow><img id="ap-retrato-img" src="assets/retrato-recorte.webp" alt="Daniel Teixeira" /></div>
+  </div>
+  <script>
+    (() => {
+      const root = document.querySelector("#apresentacao");
+      const q = (s) => root.querySelectorAll(s);
+      const tl = gsap.timeline({ paused: true });
+      const letras1 = q(".ap-nome .ap-mask:nth-child(1) .ap-l");
+      const letras2 = q(".ap-nome .ap-mask:nth-child(2) .ap-l");
+      const badges = q(".ap-badge"), linhas = q(".ap-pos .ap-line");
+
+      /* ---- CENA 1 · entrada (0-4 s) ---- */
+      // retrato: desliza da direita e assenta (escala leve)
+      tl.fromTo("#ap-retrato", { x: 160, opacity: 0 }, { x: 0, opacity: 1, duration: 1.4, ease: "expo.out" }, 0.35);
+      tl.fromTo("#ap-retrato-img", { scale: 1.06 }, { scale: 1, duration: 1.8, ease: "expo.out", transformOrigin: "50% 100%" }, 0.35);
+      // nome: letras sobem pela máscara
+      tl.fromTo(letras1, { yPercent: 108 }, { yPercent: 0, duration: 1.1, ease: "expo.out", stagger: 0.035 }, 0.2);
+      tl.fromTo(letras2, { yPercent: 108 }, { yPercent: 0, duration: 1.1, ease: "expo.out", stagger: 0.035 }, 0.42);
+      // posicionamento: linhas sobem pela máscara
+      tl.fromTo(linhas, { yPercent: 110 }, { yPercent: 0, duration: 0.9, ease: "power4.out", stagger: 0.12 }, 1.05);
+      // divisória desenha da esquerda
+      tl.fromTo("#ap-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power3.inOut" }, 1.5);
+      // áreas: badges surgem de baixo, com leve escala
+      tl.fromTo(badges, { y: 28, scale: 0.85, opacity: 0, transformOrigin: "0% 50%" }, { y: 0, scale: 1, opacity: 1, duration: 1.2, ease: "power3.out", stagger: 0.4 }, 1.6);
+      // respiro lento do retrato durante a leitura (3-8 s)
+      tl.to("#ap-retrato-img", { scale: 1.035, duration: 3.5, ease: "sine.inOut", transformOrigin: "50% 100%" }, 3);
+      // tudo assentado em ~3,1 s. CENA 2 (4-8 s): nada se move.
+
+      /* ---- CENA 3 · saída (8-8,7 s) ---- */
+      tl.to("#ap-retrato", { x: 140, opacity: 0, duration: 0.55, ease: "power3.in" }, 6.0);
+      tl.to([...letras1, ...letras2], { yPercent: -108, duration: 0.45, ease: "power3.in", stagger: 0.015 }, 6.0);
+      tl.to(linhas, { yPercent: -110, duration: 0.4, ease: "power3.in", stagger: 0.06 }, 6.1);
+      tl.to("#ap-rule", { scaleX: 0, transformOrigin: "100% 50%", duration: 0.4, ease: "power3.in" }, 6.1);
+      tl.to(badges, { y: -16, opacity: 0, duration: 0.35, ease: "power3.in", stagger: 0.04 }, 6.0);
+      // o último badge vira o ponto de partida da transição (círculo verde na cena cta)
+      tl.set({}, {}, 6.99);
+      window.__timelines["apresentacao"] = tl;
+    })();
+  </script>
+</template>

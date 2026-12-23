@@ -1,0 +1,392 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#cta-foto\" for x between 2.40s and 2.45s.",
+        "selector": "#cta-foto",
+        "dataAttributes": {},
+        "sourceFile": "/home/daniel/Documentos/portifolio/outdoor/motion/compositions/cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 5,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.667,
+        "selector": "#ap-pos > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 389.75,
+          "right": 698.91,
+          "bottom": 471.35,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "containerSelector": "#ap-pos > span:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 300,
+          "right": 698.91,
+          "bottom": 381.59,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "overflow": {
+          "bottom": 89.76
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 389.75,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "firstSeen": 0.667,
+        "lastSeen": 0.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.667
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.667,
+        "selector": "#ap-pos > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 471.35,
+          "right": 698.91,
+          "bottom": 552.94,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "containerSelector": "#ap-pos > span:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 381.59,
+          "right": 698.91,
+          "bottom": 463.19,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "overflow": {
+          "bottom": 89.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/apresentacao.html",
+        "bbox": {
+          "x": 88,
+          "y": 471.35,
+          "width": 610.91,
+          "height": 81.59
+        },
+        "firstSeen": 0.667,
+        "lastSeen": 0.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.667
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6,
+        "selector": "#cta-h > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 135.2,
+          "right": 928,
+          "bottom": 207.2,
+          "width": 840,
+          "height": 72
+        },
+        "containerSelector": "#cta-h > span:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 56,
+          "right": 928,
+          "bottom": 132.8,
+          "width": 840,
+          "height": 76.8
+        },
+        "overflow": {
+          "bottom": 74.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 135.2,
+          "width": 840,
+          "height": 72
+        },
+        "firstSeen": 6,
+        "lastSeen": 6,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6,
+        "selector": "#cta-h > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 212,
+          "right": 928,
+          "bottom": 284,
+          "width": 840,
+          "height": 72
+        },
+        "containerSelector": "#cta-h > span:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 132.8,
+          "right": 928,
+          "bottom": 209.59,
+          "width": 840,
+          "height": 76.8
+        },
+        "overflow": {
+          "bottom": 74.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 212,
+          "width": 840,
+          "height": 72
+        },
+        "firstSeen": 6,
+        "lastSeen": 6,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6,
+        "selector": "#cta-h > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 88,
+          "top": 288.79,
+          "right": 928,
+          "bottom": 360.79,
+          "width": 840,
+          "height": 72
+        },
+        "containerSelector": "#cta-h > span:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88,
+          "top": 209.59,
+          "right": 928,
+          "bottom": 286.39,
+          "width": 840,
+          "height": 76.8
+        },
+        "overflow": {
+          "bottom": 74.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 88,
+          "y": 288.79,
+          "width": 840,
+          "height": 72
+        },
+        "firstSeen": 6,
+        "lastSeen": 6,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6
+        ]
+      }
+    ],
+    "duration": 12,
+    "samples": [
+      0.667,
+      2,
+      3.333,
+      4.667,
+      6,
+      7.333,
+      8.667,
+      10,
+      11.333,
+      11.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.667,
+      3.333,
+      6,
+      8.667,
+      11.333
+    ],
+    "checked": 70,
+    "passed": 70
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 25 px (2.6% of the 960 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"WhatsApp\" at 22 px: set reading text to at least 25 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "WhatsApp",
+        "selector": "#cta-contato > li:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 114.34,
+          "y": 763,
+          "width": 119.68,
+          "height": 28
+        },
+        "time": 8,
+        "times": [
+          8,
+          8.5
+        ],
+        "fontPx": 22,
+        "floorPx": 25,
+        "seconds": 4,
+        "elements": [
+          {
+            "selector": "#cta-contato > li:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "WhatsApp",
+            "fontPx": 22,
+            "time": 8,
+            "seconds": 4
+          },
+          {
+            "selector": "#cta-contato > li:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Site",
+            "fontPx": 22,
+            "time": 8.5,
+            "seconds": 3.5
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 96
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
