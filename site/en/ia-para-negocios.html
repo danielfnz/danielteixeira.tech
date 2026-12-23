@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="../ds/tokens.css">
   <link rel="stylesheet" href="../ds/components.css">
   <link rel="stylesheet" href="../ds/case.css">
-  <link rel="stylesheet" href="../site.css?v=3">
+  <link rel="stylesheet" href="../site.css?v=4">
   <link rel="canonical" href="https://danielteixeira.tech/en/ia-para-negocios">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Daniel Teixeira">
@@ -224,13 +224,13 @@
     <section class="ds-section" id="diagnostico" data-in>
       <div class="site-diag">
         <div class="site-diag__intro">
-          <h2 class="ds-section__title site-diag__title">Answer 3 steps and start the conversation with the diagnosis in hand.</h2>
+          <h2 class="ds-section__title site-diag__title">Answer 4 steps and start the conversation with the diagnosis in hand.</h2>
           <p class="ds-lead">It takes about 2 minutes. With your answers I understand your situation and start the WhatsApp conversation already knowing what matters for your business, without wasting time on basic questions.</p>
           <ul class="site-diag__list"><li>A personal reply, straight from me, no salesperson in between.</li><li>A first conversation with no commitment.</li><li>A plan with priorities and an estimated investment, so you can decide whether it makes sense to move forward.</li></ul>
           <p class="site-diag__direct">Prefer to talk right now? <a class="ds-link" href="https://wa.me/5511955040424?text=Hi%20Daniel%21%20I%20saw%20you%20on%20the%20billboard%20and%20I%20would%20like%20to%20understand%20how%20AI%20can%20help%20my%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener" data-wa>Message me on WhatsApp</a></p>
         </div>
         <form class="site-diag__card" id="diag" novalidate data-lang="en">
-          <div class="site-diag__top" aria-live="polite"><div class="site-diag__meta"><span class="ds-label" data-diag-step>STEP 01 OF 03</span><span class="ds-label" data-diag-pct>33%</span></div><div class="site-diag__bar" aria-hidden="true"><i class="on" data-b="1"></i><i data-b="2"></i><i data-b="3"></i></div></div>
+          <div class="site-diag__top" aria-live="polite"><div class="site-diag__meta"><span class="ds-label" data-diag-step>STEP 01 OF 04</span><span class="ds-label" data-diag-pct>33%</span></div><div class="site-diag__bar" aria-hidden="true"><i class="on" data-b="1"></i><i data-b="2"></i><i data-b="3"></i><i data-b="4"></i></div></div>
           <fieldset class="site-diag__step" data-step="1">
             <legend class="site-diag__q" tabindex="-1">What is holding your business back from earning more?</legend>
             <p class="site-diag__hint">Select one or more options</p>
@@ -254,6 +254,15 @@
             </div>
           </fieldset>
           <fieldset class="site-diag__step" data-step="3" hidden>
+            <legend class="site-diag__q" tabindex="-1">About your company</legend>
+            <p class="site-diag__hint">So I can understand the size of the challenge. Takes 20 seconds.</p>
+            <p class="site-diag__sub">How many people work at the company?</p>
+            <div class="site-diag__chips"><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="equipe" value="Just me"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">Just me</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="equipe" value="2 to 5"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">2 to 5</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="equipe" value="6 to 20"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">6 to 20</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="equipe" value="21 to 50"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">21 to 50</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="equipe" value="More than 50"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">More than 50</span></span></label></div>
+            <p class="site-diag__sub">Roughly what is the monthly revenue?</p>
+            <div class="site-diag__chips"><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="faturamento" value="Up to R$ 20k"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">Up to R$ 20k</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="faturamento" value="R$ 20k to 100k"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">R$ 20k to 100k</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="faturamento" value="R$ 100k to 500k"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">R$ 100k to 500k</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="faturamento" value="Above R$ 500k"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">Above R$ 500k</span></span></label><label class="site-opt site-opt--row site-opt--chip"><input type="radio" name="faturamento" value="I prefer not to say"><span class="site-opt__box site-opt__box--r" aria-hidden="true"></span><span class="site-opt__txt"><span class="site-opt__t">I prefer not to say</span></span></label></div>
+            <label class="site-field site-diag__seg"><span>What does the company do? (optional)</span><input type="text" name="ramo" autocomplete="off" placeholder="E.g. clinic, store, agency, factory"></label>
+          </fieldset>
+          <fieldset class="site-diag__step" data-step="4" hidden>
             <legend class="site-diag__q" tabindex="-1">Almost there. How can I reach you?</legend>
             <p class="site-diag__hint">I will use it to continue the conversation on WhatsApp.</p>
             <div class="site-diag__fields">
@@ -340,7 +349,7 @@
       new IntersectionObserver(function (es) { st.end = es[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -30% 0px' }).observe(end);
     })();
   </script>
-  <script src="../diagnostico.js?v=3" defer></script>
+  <script src="../diagnostico.js?v=4" defer></script>
   <script src="../ds/ds.js" defer></script>
   <script src="../site.js" defer></script>
 </body>
