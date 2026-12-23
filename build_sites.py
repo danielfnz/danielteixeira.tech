@@ -203,7 +203,7 @@ def area_page(data):
       <p class="ds-lead">{e(area['descricao'])}</p>
     </section>
     <section class="ds-section">
-      <div class="ds-section__head"><h2 class="ds-section__title">Categorias</h2></div>
+      <div class="ds-section__head"><h2 class="ds-section__title">Segmentos</h2></div>
       <ul class="ds-cards ds-cards--2">
 {chr(10).join(cards)}
       </ul>
@@ -234,7 +234,7 @@ def category_page(data, c):
         </li>""")
     msg = f"Olá, Daniel! Vi os modelos de {c['nome']} e quero saber mais."
     body = f"""    <section class="vt-top">
-      <a class="ds-ch__back" href="/{area['slug']}"><span aria-hidden="true">←</span> Todas as categorias</a>
+      <a class="ds-ch__back" href="/{area['slug']}"><span aria-hidden="true">←</span> Todos os segmentos</a>
       <h1 class="ds-display">{e(c['titulo'])}</h1>
       <p class="ds-lead">{e(c['descricao'])}</p>
       <p class="vt-note">Estes são sites de demonstração. As empresas, as pessoas e os dados são fictícios.</p>
